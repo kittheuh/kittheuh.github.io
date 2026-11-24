@@ -1,0 +1,67 @@
+@import "common.css";
+
+body {
+    color: white;
+}
+
+#welcome-banner {
+    background: var(--forecast-night) url("/img/forecast/forecast_night.png") no-repeat;
+    background-size: cover;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .image-text-left {
+        background: rgba(48 115 188 / 70%);
+        padding: 2em;
+        text-align: center;
+        max-width: 75%;
+    }
+}
+
+.icon-gallery {
+    display: flex;
+
+    a {
+        width: 2em;
+        height: 2em;
+        margin-right: 1em;
+        background: var(--forecast-night);
+        border-radius: 100%;
+        padding: 1em;
+
+        img {
+            width: 100%;
+            height: 100%;
+        }
+    }
+
+}
+
+.big-text {
+    font-size: 4em;
+}
+
+.semi-big-text {
+    font-size: 2em;
+}
+
+#guide-arrow {
+    position: absolute;
+    user-select: none;
+    transform: scale(5) rotate(90deg);
+    bottom: 20px;
+    opacity: 0.6;
+    left: 50%;
+    color: white;
+}
+
+.image-text-left {
+    padding: 2em 5vw 2vw 5vw !important;
+}
+
+.image-text-right {
+    padding: 2em 5vw 2vw 5vw !important;
+}

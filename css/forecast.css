@@ -1,0 +1,58 @@
+@import "common.css";
+
+body {
+    background-color: var(--forecast-primary);
+    color: white;
+}
+
+a {
+    color: var(--forecast-teritary);
+}
+
+#forecast-banner {
+    background: lightblue url("/img/forecast/forecast_day.png") no-repeat;
+    background-size: cover;
+    color: black;
+    height: 496px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    section {
+        background: rgba(40 105 182 / 40%);
+        padding: 2em;
+        text-align: center;
+        border-radius: 0.75em;
+        max-width: 50%;
+    }
+}
+
+#forecast-container {
+    background: var(--forecast-primary);
+}
+
+#forecast-footer {
+    background: lightblue url("/img/forecast/forecast_night.png") no-repeat;
+    background-size: cover;
+    height: 496px;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
+
+    section {
+        text-align: center;
+        margin: auto;
+    }
+
+    div {
+        text-align: right;
+        margin: 0 1em 1em 0;
+
+        small img {
+            height: 1.2em;
+            margin-left: 0.25em;
+        }
+    }
+}

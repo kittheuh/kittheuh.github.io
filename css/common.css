@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Signika:wght@300..700&display=swap');
+
+:root {
+    --forecast-primary: rgb(20 52 90);
+    --forecast-secondary: rgb(28 74 128);
+    --forecast-teritary: rgb(40 105 182);
+    --forecast-night: rgb(40 40 73);
+    --header-background: rgb(48 115 188 / 70%);
+
+    --theme-color: rgb(124 207 255);
+    --theme-color-alt: rgb(197 230 240);
+}
+
+body {
+    font-family: "Signika", sans-serif;
+    padding: 0;
+    margin: 0;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.anim-spin-once {
+    animation: spin 2s ease-in-out 1;
+    animation-delay: 0.3s;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.25em;
+    background: var(--header-background);
+
+    div {
+        padding: .5em;
+
+        img {
+            width: 2.5em;
+        }
+
+        img:hover {
+            animation: spin 2s ease-in-out 1;
+            animation-delay: 0.3s;
+        }
+    }
+
+    nav {
+        padding-right: 1em;
+
+        .current-page {
+            opacity: 0.6;
+            text-decoration: none;
+        }
+
+        a {
+            color: white;
+            padding: 0 0.5em 0 0.5em;
+        }
+
+        a:hover {
+            opacity: 0.6;
+        }
+    }
+}
+
+.display-img {
+    border: 1px white solid;
+    border-radius: 0.75em;
+    width: 40vw;
+}
+
+.display-img-alt {
+    border: 1px white solid;
+    border-radius: 0.75em;
+    height: 30vw;
+}
+
+.image-text-left {
+    display: flex;
+    flex-direction: row;
+    padding: 4em 5vw 5vw 5vw;
+}
+
+.image-text-right {
+    display: flex;
+    background: var(--forecast-teritary);
+    flex-direction: row;
+    justify-content: flex-end;
+    padding: 4em 5vw 5vw 5vw;
+}
+
+.left-aligned {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-left: 2em;
+
+    h1 {
+        margin-bottom: .25em;
+    }
+}
+
+.right-aligned {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    padding-right: 2em;
+
+    h1 {
+        margin-bottom: .25em;
+    }
+}
+
+.centered {
+    text-align: center;
+}
+
+.link-button {
+    background: var(--forecast-teritary);
+    color: white;
+    border: 1px white solid;
+    border-radius: 0.75em;
+    text-decoration: none;
+    padding: 0.75em;
+}

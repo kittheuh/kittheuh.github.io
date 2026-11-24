@@ -2,51 +2,71 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Mittens Forecast Widget</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mittens Forecast Widget - kittheuh</title>
 
-    <link rel="stylesheet" href="forecast.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Signika:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/forecast.css">
+    <link rel="icon" href="img/icon_forecast.png" type="image/png">
 </head>
 <body>
+<header>
+    <div>
+        <img src="img/icon_forecast.png" alt="mittens forecast widget icon">
+    </div>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/polybot.html">PolyBot</a>
+        <a href="/forecast.html" class="current-page">Forecast&nbsp;Widget</a>
+    </nav>
+</header>
+
 <section id="forecast-banner">
     <section>
         <h1>Mittens Forecast Widget</h1>
         <p>A small desktop widget that displays the current weather forecast for a configurable location.</p>
         <br>
-        <a href="https://github.com/kittheuh/mittens-forecast-widget">Try now</a>
+        <a href="https://github.com/kittheuh/mittens-forecast-widget/releases" class="link-button">Try now</a>
     </section>
 </section>
 
 <section id="forecast-container">
     <div class="image-text-left">
         <div class="image-gallery">
-            <img class="display-img" src="img/forecast.png" alt="">
+            <img class="display-img" src="img/forecast/forecast.png" alt="">
         </div>
         <div class="left-aligned">
-            <h1>Free Weather Forecast</h1>
-            <p>If you ever wanted Mittens to tell you the forecast at any moment, even when the camera isn't rolling, now you can do so!</p>
+            <h1 id="just-like-the-real-deal">Just Like The Real Deal</h1>
+            <p>If you ever wanted Mittens to tell you the forecast at any moment, even when the camera isn't rolling, now you can do so! Using the ability of the internet, the widget can accept most locations in the world and provide a mostly accurate forecast!</p>
         </div>
     </div>
     <div class="image-text-right">
         <div class="right-aligned">
-            <h1>Simple & Sweet</h1>
+            <h1 id="simple-sweet">Simple & Sweet</h1>
             <p>The widget will work wherever Java is supported*. You can configure it as needed using the configuration menu, or even make it automatically start when your computer starts, allowing you to always remain in the know-how**.</p>
             <small>*Requires Java 21 or higher to run.</small>
             <small>**Automatically starting is only available on Windows.</small>
         </div>
         <div class="image-gallery">
-            <img class="display-img" src="img/forecast-alt.png" alt="">
+            <img class="display-img" src="img/forecast/forecast-alt.png" alt="">
         </div>
     </div>
     <div class="image-text-left">
         <div class="image-gallery">
-            <img class="display-img" src="img/forecast.png" alt="">
+            <img class="display-img-alt" src="img/forecast/settings.png" alt="">
         </div>
         <div class="left-aligned">
-            <h1>Free Weather Forecast</h1>
-            <p>If you ever wanted Mittens to tell you the forecast at any moment, even when the camera isn't rolling, now you can do so!</p>
+            <h1 id="configurable-open-source">Configurable & Open Source</h1>
+            <p>The code is publicly accessible on <a href="https://github.com/kittheuh/mittens-forecast-widget">GitHub</a>, and is open to contributions to make it even better.&nbsp;It features a wide arrange of configuration options to personalize it to how you want it.<br></p>
+            <ul>
+                <li>Dynamically resizeable + borderless mode + fullscreen support</li>
+                <li>Changeable temperature units</li>
+                <li>Configurable weather forecast</li>
+                <li>12-hr or 24-hr time format</li>
+                <li>Automatic update checking</li>
+                <li>System tray support</li>
+            </ul>
         </div>
     </div>
 </section>
@@ -54,11 +74,12 @@
     <section>
         <p>What are you waiting for? Get the Mittens Forecast Widget today.</p>
         <br>
-        <a href="https://github.com/kittheuh/mittens-forecast-widget">Try now</a>
+        <a href="https://github.com/kittheuh/mittens-forecast-widget/releases" class="link-button">Try now</a>
     </section>
     <br>
     <div>
-        <span>Sponsored by <img src="img/foogle.png" style="height: 1.25em"> </span>
+        <small>Copyright 2026 - PLBN • Sponsored by <a href="/foogle.html"><img src="img/forecast/foogle.png" alt="Foogle"></a></small><br>
+        <small>Forecast weather data provided by <a href="https://open-meteo.com">Open-Meteo</a> </small>
     </div>
 </section>
 </body>
