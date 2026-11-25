@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Signika:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Signika:wght@300..700&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
 
 :root {
     --forecast-primary: rgb(20 52 90);
@@ -9,6 +9,16 @@
 
     --theme-color: rgb(124 207 255);
     --theme-color-alt: rgb(197 230 240);
+
+    --fish-common: #CBCBCB;
+    --fish-rare: #0066FF;
+    --fish-epic: #B800F6;
+    --fish-legendary: #D4FB08;
+    --fish-legendary-alt: #C801EA;
+    --fish-mythical: #38FBFF;
+    --fish-mythical-alt: #C504DC;
+
+    --code-background: #2d2f30;
 }
 
 body {
@@ -29,6 +39,11 @@ body {
 .anim-spin-once {
     animation: spin 2s ease-in-out 1;
     animation-delay: 0.3s;
+}
+
+.img-full-size {
+    width: 100%;
+    height: 100%;
 }
 
 header {
@@ -77,26 +92,30 @@ header {
 .display-img {
     border: 1px white solid;
     border-radius: 0.75em;
-    width: 40vw;
+    width: 100%;
 }
 
 .display-img-alt {
     border: 1px white solid;
     border-radius: 0.75em;
-    height: 30vw;
+    height: 26em;
 }
 
 .image-text-left {
-    display: flex;
-    flex-direction: row;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    /*display: flex;*/
+    /*flex-direction: row;*/
     padding: 4em 5vw 5vw 5vw;
 }
 
 .image-text-right {
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    /*display: flex;*/
+    /*flex-direction: row;*/
+    /*justify-content: flex-end;*/
     background: var(--forecast-teritary);
-    flex-direction: row;
-    justify-content: flex-end;
     padding: 4em 5vw 5vw 5vw;
 }
 
@@ -114,7 +133,7 @@ header {
 .right-aligned {
     display: flex;
     flex-direction: column;
-    align-items: flex-end;
+    align-items: flex-start;
     padding-right: 2em;
 
     h1 {
@@ -126,6 +145,10 @@ header {
     text-align: center;
 }
 
+.align-right {
+    text-align: right;
+}
+
 .link-button {
     background: var(--forecast-teritary);
     color: white;
@@ -133,4 +156,32 @@ header {
     border-radius: 0.75em;
     text-decoration: none;
     padding: 0.75em;
+}
+
+.divider {
+    border-width: 1px 0 1px 0;
+    border-style: solid;
+    border-color: var(--fish-common);
+    text-align: center;
+
+    padding: 1em;
+    h1 {
+        margin: 0;
+    }
+}
+
+a {
+    color: var(--fish-common);
+}
+
+code {
+    background: var(--code-background);
+    padding: 0.2em;
+    border-radius: 3px;
+    border: 1px solid var(--fish-common);
+    font-family: "JetBrains Mono", monospace;
+}
+
+ul {
+    margin: 0;
 }

@@ -3,15 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>kittheuh</title>
+    <title>Home - kittheuh</title>
 
     <link rel="stylesheet" href="css/index.css">
-    <link rel="icon" href="img/icon_avatar.png" type="image/png">
+    <link rel="icon" href="img/icons/icon_avatar.png" type="image/png">
+    <script src="js/index.js"></script>
 </head>
 <body>
 <header>
     <div>
-        <img src="img/icon_avatar.png" alt="profile picture of kittheuh">
+        <img src="img/icons/icon_avatar.png" alt="profile picture of kittheuh">
     </div>
 
     <nav>
@@ -27,15 +28,16 @@
 <section id="welcome-banner">
     <div class="image-text-left">
         <div class="image-gallery">
-            <img src="img/icon_avatar.png" alt="">
+            <img src="img/icons/icon_avatar.png" alt="">
         </div>
         <div class="left-aligned">
             <h1 class="big-text">Kit • kittheuh</h1>
             <p class="semi-big-text">Software Developer • Beginner Digital Artist</p>
             <div class="icon-gallery">
-                <a href="https://github.com/kittheuh"><img src="img/icon_github.svg" alt="GitHub"></a>
-                <a href="https://artfight.com/~kittheuh"><img src="img/icon_artfight.svg" alt="Art Fight"></a>
-                <a href="https://twitter.com/lucky_the_uh"><img src="img/icon_twitter.svg" alt="Twitter"></a>
+                <a href="https://github.com/kittheuh"><img src="img/icons/icon_github.svg" alt="GitHub"></a>
+                <a href="https://twitter.com/lucky_the_uh"><img src="img/icons/icon_twitter.svg" alt="Twitter"></a>
+                <a href="https://artfight.com/~kittheuh"><img src="img/icons/icon_artfight.svg" alt="Art Fight"></a>
+                <a href="https://modrinth.com/user/kittheuh"><img src="img/icons/icon_modrinth.svg" alt="Modrinth"></a>
             </div>
         </div>
     </div>
@@ -43,11 +45,122 @@
 <main>
     <div class="image-text-right">
         <div class="right-aligned">
-            <h1>Just Like The Real Deal</h1>
-            <p>If you ever wanted Mittens to tell you the forecast at any moment, even when the camera isn't rolling, now you can do so! Using the ability of the internet, the widget can accept most locations in the world and provide a mostly accurate forecast!</p>
+            <h1>Who are you?</h1>
+            <p>
+                I am a 19-year-old software developer having over 5 years of experience. I dabble in drawing and graphic design sporadically, and I've been trying to get into it more.
+                I have created a wide array of applications and software throughout, ranging from Discord bots to standalone applications, or game modding. These projects vary from solo projects to team projects.
+                <br>
+                <br>Below is the list of languages I know, ranked from most familiar, to beginner status.
+            </p>
+            <ul>
+                <li>Java</li>
+                <li>HTML + CSS + JavaScript</li>
+                <li>NodeJS</li>
+                <li>Python</li>
+                <li>C++</li>
+                <li>C#</li>
+                <li>SQL</li>
+            </ul>
+            <span>Below are a list of my more significant projects.</span>
         </div>
         <div class="image-gallery">
-            <img class="display-img" src="img/forecast/forecast.png" alt="">
+            <div class="code-window">
+                <div class="code-header">
+                    <div class="code-header-button mb-red"></div>
+                    <div class="code-header-button mb-yellow"></div>
+                    <div class="code-header-button mb-green"></div>
+                </div>
+                <div class="code-content">
+                    <span>void main(String[] args) {</span><br>
+                    <span>&nbsp;&nbsp;IO.println("Hello World!");</span><br>
+                    <span>}</span><br>
+                    <br>
+                    <span>const welcome = () => console.log("Hello World!");</span><br>
+                    <span>welcome()</span><br>
+                    <br>
+                    <span>print("Hello World!")</span><br>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="divider">
+        <h1>Past Projects</h1>
+    </div>
+
+    <div class="image-text-right">
+        <div class="right-aligned">
+            <h1 id="forecast-widget"><a href="/forecast.html">Mittens Forecast Widget</a></h1>
+            <p>
+                A small little app that displays the current weather forecast for any set location.
+                <br>The widget is stylized in the theme of the <code>&forecast</code> command in PolyBot, and was made with the intent to be a little app to leave open in the background to always know the weather forecast.
+                <br>
+                <br>The dedicated page for the widget is designed around the idea of it being a site that could be accessed within the PolyBot: Fishing universe, and as if the app was a cool thing released by the local news station.
+            </p>
+        </div>
+        <div class="image-gallery align-right">
+            <img src="img/forecast/forecast.png" alt="mittens forecast widget preview" class="display-img">
+            <br><small>Mittens sprite & icons drawn by <a href="https://guns.lol/olliedid_that" target="_blank">olliedid_that</a></small>
+            <br><small>Forecast data provided by <a href="https://open-meteo.com" target="_blank">Open-Meteo</a></small>
+        </div>
+    </div>
+
+    <div class="image-text-right">
+        <div class="right-aligned">
+            <h1 id="polybot">PolyBot & PolyBot: Fishing</h1>
+            <p>
+                A Discord Bot written in Java that features a fishing mini-game complete with an encyclopedia of various fish species and with an idea of a storyline to tie into it.
+                <br>The bot also has other features including:
+            </p>
+            <ul>
+                <li>Moderation functionality (Punishment commands & logging)</li>
+                <li>Message Logging & Purging</li>
+                <li>Media Manipulation (Adding effects overlays onto images or videos)</li>
+            </ul>
+            <p>It is a joint project between members of the <i>PolyBot Team</i>. The team helps create assets and writing for the bot, with my role being the Lead Developer and bot creator.</p>
+        </div>
+        <div class="image-gallery align-right">
+            <img src="img/polybot.png" alt="polybot profile" class="display-img">
+            <br><small>PolyBot character drawn by <a href="https://blahblehsblog.blogspot.com/" target="_blank">blah.bleh</a></small>
+            <br><small>Logo created by me</small>
+        </div>
+    </div>
+
+    <div class="image-text-left">
+        <div class="image-gallery">
+            <img src="img/changing_tides_banner.png" alt="banner for changing tides" class="display-img">
+            <br><small>Game banner drawn by <a href="https://blahblehsblog.blogspot.com/" target="_blank">blah.bleh</a></small>
+            <br><small>Game icon created by me</small>
+        </div>
+        <div class="left-aligned">
+            <h1 id="changing-tides">Changing Tides: Public Alpha</h1>
+            <p>
+                Originally created for a game jam alongside <a href="https://exonauto.me" target="_blank">ExonAuto</a> & <a href="http://blahblehsblog.blogspot.com" target="_blank">blah.bleh</a>,
+                <br>Changing Tides is a 2D top down web game where you play as a magical shape-shifting harp seal named Oakley, who aims to try and restore the relations between the land and sea tribes.
+                <br>
+                <br>As a result of being a public alpha, expect it to not be polished out, but it is playable & beatable.
+            </p>
+            <a href="https://polyjam.win/" class="link-button" target="_blank">Play now</a>
+        </div>
+    </div>
+
+    <div class="image-text-right">
+        <div class="right-aligned">
+            <h1 id="plugin-mod">Minecraft Mods & Server Plugins</h1>
+            <p>
+                I have written various custom plugins for Minecraft servers, and have managed them too, having used the server softward, <a href="https://papermc.io">Paper</a>, extensively. Additionally, I have dabbled a bit in making Minecraft mods.
+                <br>Below are a few examples of my prior work.
+            </p>
+            <ul>
+                <li><a href="https://modrinth.com/mod/voicecommands">VoiceCommands</a> • Source engine style voice command menu to quickly send customizable chat binds</li>
+                <li><a href="https://modrinth.com/plugin/explosive-arrows">Explosive Arrows</a> • Plugin adding a new arrow that explodes on impact</li>
+                <li><a href="https://github.com/kittheuh/PolySit">PolySit</a> • Rudimentary plugin to let players sit down on any block.<br><small>This plugin predates cushions being added.</small></small></li>
+            </ul>
+            <p>I also managed the two Minecraft Civilization events that happened in New Polynomers Country.</p>
+        </div>
+        <div class="image-gallery align-right">
+            <img src="img/voice_commands.png" alt="voicecommands menu interface" class="display-img-alt">
+            <br><small>Credit to VALVe for creating the Source™ engine and the interface the mod uses as a basis</small>
         </div>
     </div>
 </main>
