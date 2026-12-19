@@ -1,0 +1,37 @@
+{
+  "name": "Mittens The Cat",
+  "af_link": "https://artfight.net/character/9553344",
+  "profile": {
+    "label": "Cisgender Bisexual Male",
+    "pronouns": "he/him",
+    "species": "Cat-deer Hybrid",
+    "height": 57,
+    "occupation": "Meteorologist & Weatherman"
+  },
+  "general": {
+    "img": [
+      {
+        "url": "mittens_the_cat.png",
+        "alt": "Tan & white tabby cat-deer hybrid, who has light tan deer like antlers. He is wearing a brown coat sweater and hat with white fluff, alongside dark gray pants and boots while carrying a lit purple lantern, which is his standard outfit",
+        "credit": "olliedid_that"
+      },
+      {
+        "url": "mittens_rashh.png",
+        "alt": "Fullbody of Mittens standing, wearing his standard outfit",
+        "credit": "Rashh"
+      },
+      {
+        "url": "mittens_themultixpgdm.png",
+        "alt": "Fullbody of Mittens sitting with his legs crossed, he is wearing a turquoise button up beach polo shirt and a straw hat, alongside light blue shorts and has brown sandals off to the side, which is his summer outfit",
+        "credit": "TheMultiX PGDM"
+      },
+      {
+        "url": "mittens_neovalente.png",
+        "alt": "Fullbody of Mittens walking towards the camera, wearing his summer outfit",
+        "credit": "NeoValente"
+      }
+    ],
+    "bio": "Mittens The Cat is often seen during the winter. He works at the local news station serving as their meteorologist, and has a degree in the respective field. He is very outgoing and friendly if you talk to him. He grows antlers in the winter, shedding them by summer. It's a trait that runs in his family.<br><br>Mittens isn't a local resident of Poliboro. He moved here a few years back from his family's home in a desolate and cold region. Growing up was always a struggle, as his family wasn't exactly rich. This, bundled with the unpredictable weather patterns, proved to be tough for him and his family. Despite these problems, Mittens would increasingly grow a fascination for weather in general. He eventually developed a sense for the weather, becoming the person to ask for the upcoming forecast for the week. <br><br>This sense would prove useful one day. On a day that Mittens knew it would be freezing to the point of being fatal, his father went to do some upkeep on the family farm. Mittens prevented him from leaving and warned him of the developing conditions. Despite hesitance, he listened and is the only reason his father is still alive today. That day would end up having the worst conditions ever recorded in that region.<br><br>Several years afterwards, Mittens would move to Poliboro to study to become a meteorologist. His family saved up enough money so he could accomplish this. Shortly after, he would obtain his degree as valedictorian and get a job at the local news station. He helps provide for his family remotely by sending back a portion of his paycheck. Given his sense of the weather, he is regarded as the best meteorologist in town.",
+    "bio_alt": "Yes, his full name is 'Mittens The Cat', his last name is Cat."
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "PolyBot",
+  "af_link": "https://artfight.net/character/9766615",
+  "artist": "blah.bleh",
+  "profile": {
+    "label": "N/A",
+    "species": "Probably a Cat",
+    "height": 44,
+    "occupation": "N/A"
+  },
+  "general": {
+    "img": [
+      {
+        "url": "polybot.png",
+        "alt": "White semi-anthro cat with brown markings wearing a blue spotted bowtie",
+        "credit": "blah.bleh"
+      },
+      {
+        "url": "polybot_blahbleh_king.png",
+        "alt": "White semi-anthro cat with brown markings wearing a blue spotted bowtie",
+        "credit": "blah.bleh"
+      }
+    ],
+    "bio": "PolyBot is a semi-anthro cat who is the sibling of PolyDevBot."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Fisher White",
+  "artist": "shashlml",
+  "profile": {
+    "label": "Cisgender Heterosexual male",
+    "pronouns": "he/him",
+    "species": "Cat",
+    "height": 58,
+    "occupation": "Fisher"
+  },
+  "general": {
+    "img": "fisher.png",
+    "img_alt": "White cat with light blue fur markings",
+    "bio": "Fisher is pretty much an expert on the fish that commonly appear near Poliboro Beach year round. This isn't surprising considering his background.<br><br>At a young age, he always had an interest in marine wildlife and moreso in particular, fishing and the act of casting your rod to catch something. A key player in the reason in him forming this interest in fishing was as a result of his father working as a commercial fisherman for a nearby city. Fisher would often try to tag along with his dad to observe him at work, often sneaking onto the boat without his father's knowledge, as he would often get denied if he were to ask for permission normally.<br><br>As he got older, he would take on fishing as a hobby alongside his studies into marine wildlife. He figured that he might as well try to learn about the fish he would catch up. Nowadays, he is usually seen near or on the pier, casting his rod to try and catch fish.",
+    "bio_alt": "His dream goal is to become a fisherman just like his father, but as of now, no opportunity has come up."
+  }
+}

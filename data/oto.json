@@ -1,0 +1,28 @@
+{
+  "name": "Oto Tilack",
+  "af_link": "https://artfight.net/character/9684840",
+  "profile": {
+    "label": "Cisgender Gay Male",
+    "pronouns": "he/him",
+    "species": "Merman Otter",
+    "height": 59,
+    "occupation": "Deep Sea Tour Guide Backup"
+  },
+  "general": {
+    "img": [
+      {
+        "url": "oto.png",
+        "alt": "Light brown otter with light tan markings and slight yellow hair, with a tooth necklace, and a blue mermaid tail when underwater, otherwise blue shorts with a dark gray tank top",
+        "credit": "blah.bleh"
+      },
+      {
+        "url": "oto_creechur.png",
+        "alt": "TODO",
+        "credit": "Creechur",
+        "credit_link": "https://artfight.net/~Creechur"
+
+      }
+    ],
+    "bio": "Oto Tilack lives in the ocean with his sister Koral. He is very fond of his family and is quick to rush to their defense. Since he lives with his sister, he sometimes helps her on her deep-sea tours and fills in for her when she is unable or unwilling to take people down. His shark tooth necklace is a family heirloom passed down several generations from when one of his ancestors fought off a shark to defend the family.<br><br>He is currently dating Shork. They first met when Shork was surfing, and an inexperienced surfer collided with him, knocking him unconscious. Oto noticed and safely carried the incapacitated Shork back to land, administering CPR until Shork woke up. Soon after, they became good friends. Although people around them said they were perfect for each other, they did not enter a romantic relationship for a decent amount of time. Now, however, they are practically inseparable.<br><br>After Shork and Oto met, Oto learned how to surf and now greatly enjoys it. He usually surfs alongside Shork, with a custom-made board similar to his boyfriend's. Unlike surfing, however, he does not understand the appeal of fishing and prefers to dive into the ocean for fish. He likes talking to people about the ocean, which is one of the reasons he helps Koral with deep-sea tours."
+  }
+}

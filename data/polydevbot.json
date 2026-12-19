@@ -1,0 +1,31 @@
+{
+  "name": "PolyDevBot",
+  "af_link": "https://artfight.net/character/9766769",
+  "profile": {
+    "label": "N/A",
+    "species": "Probably a Cat",
+    "height": 45,
+    "occupation": "N/A"
+  },
+  "general": {
+    "img": [
+      {
+        "url": "polydevbot.png",
+        "alt": "White and black furred semi-anthro cat with gray markings and cyan eyes",
+        "credit": "blah.bleh"
+      },
+      {
+        "url": "polydevbot_blahbleh_queen.png",
+        "alt": "Fullbody of PolyDevBot sitting in a monarch inspired chair, while bolstering a smug grin",
+        "credit": "blah.bleh"
+      },
+      {
+        "url": "polydevbot_neolucian.png",
+        "alt": "Fullbody of PolyDevBot standing while confused",
+        "credit": "Neolucian",
+        "credit_link": "https://artfight.net/~Neolucian"
+      }
+    ],
+    "bio": "PolyDevBot is a semi-anthro cat who is the sibling of PolyBot."
+  }
+}

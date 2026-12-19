@@ -1,0 +1,19 @@
+{
+  "name": "Nox",
+  "profile": {
+    "label": "Genderless",
+    "pronouns": "any/all",
+    "species": "Cat",
+    "height": -1,
+    "occupation": "N/A"
+  },
+  "general": {
+    "img": [
+      {
+        "url": "nox_ref.png",
+        "alt": "Reference sheet for Nox. They are a small light black cat with white paws and big eyes. They are wearing a dim green onesie which covers them from the torso to the legs"
+      }
+    ],
+    "bio": "Nox is a little fella."
+  }
+}

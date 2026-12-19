@@ -1,0 +1,1069 @@
+{
+  "KORIETTE_FLORRIE": {
+    "name": "Koriette Florrie",
+    "aliases": ["koi"],
+    "artist": "olliedid_that",
+    "version": "V_1_9",
+    "emoji": "<:koriette_florrie:1492688308776734900>",
+    "height": 55,
+
+    "email": "koriette@florrie.co",
+    "social_media": "koiflorrie",
+
+    "color": "ffebbf",
+    "description": "Koriette \"Koi\" Florrie is a straight transgender female (she/they) and is married to Pettal Florrie. She's 4 feet and 7 inches tall. She runs the local fishing store (`&shop`), selling mainly fishing items like bait or tackle.\n\nShe secretly set up the wedding along with the help of Shork to surprise Pettal, which resulted in him nearly fainting when she told him the news.",
+    "tooltip": "She is very suspicious of the fish dealer, after all, it was an armed robbery on the delivery truck.",
+    "alt_text": "Cream colored cat with pale orange and brown splotches and a fish tail, wearing blue shorts and a white t-shirt with an orange fish on it",
+
+    "metadata": {
+      "shop": {
+        "title": "Fishing Shop",
+        "color": "COOLDOWN_ADD",
+        "image_url": "https://media.discordapp.net/attachments/1190339251628417184/1192383937553641472/Tak_berjudul715_20240104152751.png",
+        "april_image_url": "https://cdn.discordapp.com/attachments/1209159681147412501/1484361553695346699/IMG_1878.png",
+
+        "lines": [
+          "Don't forget to release your blue shark cats!",
+          "Before you ask, we do not sell drugs.",
+          "No %s, uranium is not edible.",
+          "Please do not eat the glass, it's not a glass fish... not like you should be eating those anyway...",
+          "Do not touch the protoshark. Please.",
+          "Sometimes, I dream about milk.",
+          "Whatcha need?",
+          "Hewwo! :3",
+          "Lovely day we're having eh?",
+          "Cheat sheet? I haven't had those in stock for a year now.",
+          "Yes, I am technically a fish. No, don't cast your fishing bobber on me.",
+          "I hate having to refund people just because nobody caught their decoy.",
+          "Sorry if you caught my decoy! I was just being silly.",
+          "Mittens is a pretty chill dude, too bad he likes the winter so much, I can't stand it with this outfit on.",
+          "I'm somehow still looking for the perfect fish to add to my aquarium.",
+          "Tips are greatly appreciated :3 (&tip)",
+          "What a day, eh?",
+          "Welcome %s!",
+          "What can I get for you, %s?",
+          "Hope you get a good catch!",
+          "Wow, good catch %s! Or, maybe you didn't catch anything at all.",
+          "Legend has it, there is a fish that just doesn't even appear at all, but somehow people catch it, maybe it a type of fish that falls back?",
+          "Fishing souvenirs are at aisle 4.",
+          "I don't even bother questioning how these fish evolved to how they are now.",
+          "Fish.",
+          "I love swimming in the waters, but some of the fish are a bit rude.",
+          "I've got me some secrets I cannot tell you all, because the haters will sabotage me.",
+          "Fisher is pretty cool to be around, but he can be a bit troubling to talk to sometimes.",
+          "Pettal is my husband, he loves flowers and gardening, and I love helping him out with his garden.",
+          "There's an encyclopedia that describes most of the fish the best it can, but there's always more fish out there.",
+          "Bad news %s, our sale just ended an hour ago.",
+          "Welcome to the shop!",
+          "Mittens says sorry if you caught his decoy.",
+          "Fisher should wear a fish shirt, I think it'd fit him.",
+          "HAI PETTA- Oh, hi there %s.",
+          "Hmm.. :3c",
+          "We cannot be legally held liable for any broken rift baits.",
+          "I don't know.",
+          "Pettal keeps bothering me to sell plants, but I get why.",
+          "Started seeing some new people around the area lately, it's always nice.",
+          "Don't trust that dealer, they robbed me the other day.",
+          "I love the salmon plushies that Tally makes, they're just so cute!",
+          "Seen that weird dealer around %s?",
+          "Minty loves halloween, maybe too much at times.",
+          "Zahria scares me a bit, I mean how often do you see the undead arise from the grave?",
+          "Don't ask about Pettal's former last name, just don't. He wouldn't tell you either unless it was like, a government thing.",
+          "Shork offered me a surf board the other day, I accepted it but have yet to use it.",
+          "Heard the new casino closed. Wonder why.",
+          "Zahria is a bit interesting, or maybe it's just me?",
+          "So glad they redesigned the bait package.",
+          "December is truly the jolliest time of the year.",
+          "Santa stopped by earlier and gave me a gift, it made my day!",
+          "Do not mention that one fish please.",
+          "Welcome back %s, please don't step on Ollie or Melmed.",
+          "Sorry %s, I can't give credit! Come back when you're a little, mmm... richer!",
+          "Please don't eat the worms in the bait, read the box warning labels.",
+          "Again, gamble baits do not work on slot machines neither in casinos.",
+          "The guardian angel won't save you from committing a crime, I can't believe I have to mention this??",
+          "I have dealt with you before!",
+          "do you know how to fix the cash register its been meowing for a week straight",
+          "Remember, you cannot use a star bait on a mythical, especially on a Grahaj. It's commons to epics only.",
+          "DO NOT TRY TO EAT TIME BAITS! They do not make you time travel!",
+          "Aw man! I was about to go on my lunch break.",
+          "I'm happy for Mittens! He deserves that meteorologist position.",
+          "I'm no longer selling the salmon plushies, you'll have to visit Bridget's decor shop right across the street.",
+          "They finally fixed that taxi service, it was about time.",
+          "The tax rate here in Poliboro is really low, it's really great for us small businesses.",
+          "The restaurant nearby has some nice food, but it's a shame they don't always sell chicken tenders.",
+          "Were you the one asking who Salem was? Oh okay, sorry, mix up.",
+          "Oh that kid in the bush? Eh, he does that."
+        ]
+      }
+    }
+  },
+
+  "PETTAL_FLORRIE": {
+    "name": "Pettal Florrie",
+    "aliases": ["spring"],
+    "season": "SPRING",
+    "artist": "blah.bleh",
+    "version": "V_1_12",
+    "emoji": "<:pettal_florrie:1492924740048916581>",
+    "height": 62,
+
+    "email": "pettal@florrie.co",
+    "social_media": "pettalr_",
+
+    "color": "f5dbba",
+    "description": "Pettal Florrie is a bisexual transgender male (he/him) who is married to Koriette Florrie (Koi). He has a passion in gardening and loves caring for the natural fauna in the area, even having his own garden in the local park. He was completely unaware of the wedding being planned and almost fainted when he found out the news.",
+    "tooltip": "That would've been a really expensive medical bill..",
+    "alt_text": "Pale cat wearing a green checkered shirt with gray sleeves, alongside a green beanie, tan shorts, brown slip on shoes with white socks"
+  },
+
+  "MITTENS_THE_CAT": {
+    "name": "Mittens The Cat",
+    "aliases": ["winter"],
+    "season": "WINTER",
+    "version": "V_1_10",
+    "emoji": "<:mittens_the_cat:1492924734696984867>",
+    "height": 57,
+
+    "email": "mittenscat@foogle.com",
+    "social_media": "mittensthecat",
+    "artist": "olliedid_that",
+
+    "color": "e6c09c",
+    "description": "Mittens The Cat is a cis bisexual male cat-deer hybrid (he/him) who is often seen during the winter. He works at the local news station serving as their meteorologist, and has a degree in the respective field. He is very outgoing and friendly if you talk to him. He grows antlers in the winter, shedding them by summer. It's a trait that runs in his family.\n\nMittens isn't a local resident of Poliboro. He moved here a few years back from his family's home in a desolate and cold region. Growing up was always a struggle, as his family wasn't exactly rich. This, bundled with the unpredictable weather patterns, proved to be tough for him and his family. Despite these problems, Mittens would increasingly grow a fascination for weather in general. He eventually developed a sense for the weather, becoming the person to ask for the upcoming forecast for the week. \n\nThis sense would prove useful one day. On a day that Mittens knew it would be freezing to the point of being fatal, his father went to do some upkeep on the family farm. Mittens prevented him from leaving and warned him of the developing conditions. Despite hesitance, he listened and is the only reason his father is still alive today. That day would end up having the worst conditions ever recorded in that region.\n\nSeveral years afterwards, Mittens would move to Poliboro to study to become a meteorologist. His family saved up enough money so he could accomplish this. Shortly after, he would obtain his degree as valedictorian and get a job at the local news station. He helps provide for his family remotely by sending back a portion of his paycheck. Given his sense of the weather, he is regarded as the best meteorologist in town.",
+    "tooltip": "Yes, his full name is 'Mittens The Cat', his last name is Cat.",
+    "alt_text": "Tan & white tabby cat-deer hybrid, who has light tan deer like antlers. He is wearing a brown coat sweater and hat with white fluff, alongside dark gray pants and boots while carrying a lit purple lantern",
+
+    "metadata": {
+
+      "m_forecast": {
+        "scale": 0.65,
+
+        "warning_lines": {
+          "FLOOD_WATCH": "A flood watch is in effect as flooding is possible. Be prepared to move to higher ground.",
+          "FLOOD_WARNING": "Flood warning in this area until %s. Seek higher ground on foot immediately.",
+
+          "THUNDERSTORM_WATCH": "A thunderstorm watch is in effect for Poliboro Beach until %s.",
+          "THUNDERSTORM_WARNING": "A thunderstorm warning has been issued to Poliboro Beach and the surrounding areas.",
+
+          "WINTER_STORM_WATCH": "Winter storms may occur in the area of Poliboro Beach on %s.",
+          "WINTER_STORM_WARNING": "A winter storm warning has been issued. Do not attempt to travel until conditions improve.",
+
+          "HURRICANE_WATCH": "A hurricane watch is in effect for the Poliboro Beach and surrounding areas.",
+          "HURRICANE_WARNING": "Hurricane warning in this area until %s. Seek refuge.",
+
+          "HEAT_WAVE_WATCH": "Abnormal high temperatures are expected to hit Poliboro Beach on %s. Stay indoors if possible.",
+          "HEAT_WAVE_WARNING": "Heat wave warning caused by abnormally high temperatures. Avoid being outdoors."
+        },
+
+        "forecast_lines": {
+          "DAY_CLEAR":  [
+            "Wear sunscreen. Or don't. I can't make you.",
+            "Ideal weather to go to the beach.",
+            "Typical day with absolutely nothing going on.",
+            "If you're into using umbrellas, today is a day to do so.",
+            "Returning due to popular demand; the sun."
+          ],
+
+          "DAY_PARTLY_CLOUDY": [
+            "Perfect day for a swim.",
+            "You could get by with less sunscreen today.",
+            "This will probably do."
+          ],
+
+          "DAY_MOSTLY_CLOUDY":  [
+            "You don't have to wear sunscreen. Not like you would anyways.",
+            "Now this may look like a cloudy day with some sun peaking out. I can assure you, you'll get the sun blasting at you.",
+            "I'm not going to begin explaining how this works."
+          ],
+
+          "NIGHT_CLEAR":  [
+            "The moon looks nice outside.",
+            "About as average as the night can get.",
+            "There's sunscreen, but is there such thing as moonscreen?"
+          ],
+
+          "NIGHT_PARTLY_CLOUDY": [
+            "It's a bit late for for a swim.",
+            "I don't think you'll need sunscreen for this.",
+            "This'll do."
+          ],
+
+          "NIGHT_MOSTLY_CLOUDY":  [
+            "Good luck star-gazing.",
+            "Ah. It's gonna be really dark out.",
+            "It might be cold outside."
+          ],
+
+          "CLOUDY": [
+            "I know Chicken Little told you it was but the sun is not, in fact, vanishing forever.",
+            "Someone out there probably feels really sad. It'll get better.",
+            "You could get away with not wearing sunscreen today."
+          ],
+
+          "THUNDERSTORM":  [
+            "Use an umbrella. On second thought, don't.",
+            "It may seem like a perfect time to go jump in puddles. Good luck with that.",
+            "Thunder thunder go away? Is that even a phrase.",
+            "Heard someone is an aspiring lightning strike victim. I don't recommend that.",
+            "Careful taking cover under trees, lightning can easily topple them.",
+            "If you're scared of the thunder, don't worry. I am too.",
+            "No, getting struck by lightning doesn't give you superpowers.",
+            "My antlers do not work as lightning rods, please stop asking.",
+            "Whatever thunder god must've woken up on the wrong side today.",
+            "What are the odds of lightning striking the same place twice anyway?"
+          ],
+
+          "RAIN": [
+            "Rain rain go away or something.",
+            "Umbrella fans will love this.",
+            "You'll get your fur wet easily."
+          ],
+
+          "SHOWERS":  [
+            "I know some of you need this.",
+            "This will probably affect the trout population."
+          ],
+
+          "DRIZZLE": [
+            "It's like it isn't even raining outside.",
+            "I know someone's gonna be using an umbrella.",
+            "If you're into using umbrellas, well, go for it.",
+            "Chances are high for rainbow sightings today!",
+            "It might feel like it's just very humid today, but it is still raining. Technically.",
+            "Be prepared to have your fur get slightly moister than you think.",
+            "Great weather for a jog. The moisture really helps keep you cool.",
+            "Some say it's the prequel to rain. I'd say it's more like a failed beta.",
+            "I know I usually recommend relevant clothes but, what even is that for a drizzle?",
+            "This is what the woke mob wants rain to be."
+          ],
+
+          "FREEZING_DRIZZLE": [
+            "Just some extremely light snowfall, nothing of importance.",
+            "It's cold enough for snow to build up."
+          ],
+
+          "ICE_COLD_DRIZZLE": [
+            "We didn't start the snowfall, it was always falling since the day started.",
+            "Now, it's gonna get a bit cold, but that's okay."
+          ],
+
+          "COLD_DRIZZLE": [
+            "It's gonna get a bit chilly, make sure you wear a jacket.",
+            "Not enough snow to build a snowman. Good luck."
+          ],
+
+          "BLIZZARD": [
+            "Now's a good time to wear something similar to me.",
+            "Look, I know half of this city wears no footwear, but this is one of the times I advise putting some shoes on.",
+            "That winter storm warning isn't a joke."
+          ],
+
+          "SNOWSTORM":  [
+            "It'll start looking like Snow White outside but oh well.",
+            "Don't eat the yellow snow. Or any snow for that matter.",
+            "Perfect weather to read a book by a fire."
+          ],
+
+          "SNOW": [
+            "Not much to see here, just a couple of snowflakes.",
+            "Have fun making snow angels."
+          ],
+
+          "DROUGHT":  [
+            "Everyone in McKinney is dead.",
+            "Like, carry more water bottles?",
+            "Oh [BLEEP], that's really bad.",
+            "Now's a great time to use an air conditioner.",
+            "At least put some sandals on today, its hot enough that it'll burn your paws right off."
+          ],
+
+          "FLOOD": [
+            "Try to avoid entering the flood waters.",
+            "Don't underestimate a flood! Keep your guard up!",
+            "Don't drive! These waters could easily kill a vehicle."
+          ],
+
+          "HURRICANE": [
+            "I wouldn't recommend you go fishing right now at all.",
+            "Looking at some high wind speeds or something. Wear a jacket.",
+            "For the love of the PolyBot team, do not use an umbrella.",
+            "This will greatly affect the trout population.",
+            "Hey, don't ignore that warning."
+          ],
+
+          "FOGGY": [
+            "They say it's been coming for a while now.",
+            "If you've ever wanted to taste a cloud, now's your chance.",
+            "You're lucky I managed to get to the studio today, I could barely see my own arms.",
+            "If you get lost in the fog, the best course of action is to stay where you are. Probably.",
+            "Be careful, you never know what's lurking in the fog.",
+            "I almost said 'frog' instead of 'fog' just now.",
+            "Why don't they just get a big fan and blow it all away?",
+            "Make sure to wear bright colors, like a high-vis vest! That'll make sure people know you're there.",
+            "Perfect weather for hide-and-seek. Unless you're the seeker.",
+            "Pay extra attention when crossing the street. It may be hard for drivers to spot pedestrians."
+          ]
+        }
+      }
+    }
+  },
+
+  "SODA": {
+    "name": "Soda Kantra",
+    "aliases": ["summer1"],
+    "season": "SUMMER",
+    "email": "s_oda@foogle.com",
+    "artist": "olliedid_that",
+    "version": "V_1_14",
+    "emoji": "<:soda:1492924745975464129>",
+    "height": 59,
+
+    "color": "f07b76",
+    "description": "Soda Kantra is a genderfluid pansexual ace cat (they/them) who has a transparent glass-like outer shell containing a liquid. They are both the shell and liquid contained inside. Soda has a degree in business with a minor in accounting from their time at a nearby university.\n\nAfter graduating, they took up a job offer to help work at the Poliboro Farmer's Market as a volunteer financial assistant. Over time, Soda would continue to help them out in more than just the financial side of the market, quickly making their way up the ranks to the point where they practically run the whole thing now. As a result of this, they currently work full-time there as the lead manager. They're often seen around the place, inspecting stands to make sure they are compliant or helping run other people's stands while they are away by helping sell off items or managing their finances.\n\nOn the side, they work part-time at the local tourism agency which sponsors tourism to and from the city, which include but are not limited to the deep sea tours or flights towards Mount Calik.",
+    "tooltip": "Due to an accident resulting in the loss of their right ear, they are considered deaf in that ear.",
+    "alt_text": "Clear glass like cat filled with an orange liquid, wearing an orange flower t-shirt and a watch. Has a purple umbrella and an orange on the top of their head, with one ear chipped off",
+
+    "metadata": {
+      "decor": {
+        "BOTTOM_RIGHT": "FRESH_DRINK"
+      },
+
+      "shop": {
+        "title": "Poliboro Farmer's Market",
+        "color": "FISH_EPIC",
+
+        "_image_url": "",
+        "lines": [
+          "Make sure to visit the information booth.",
+          "Kept watch on your stall %s, it's all good still.",
+          "Fancy seeing you here %s.",
+          "Don't forget you can check your transaction log for any missed sales. (&market logs)",
+          "Good news, your stall passed inspection, although was to be expected."
+        ]
+      }
+    }
+  },
+
+  "SHORK": {
+    "name": "Shork",
+    "aliases": ["summer2"],
+    "season": "SUMMER",
+    "artist": "blah.bleh",
+    "version": "V_1_14",
+    "emoji": "<:shork:1492924744893468712>",
+    "height": 59,
+
+    "color": "6ed4ee",
+    "description": "Shork is a gay cis male (he/him) cat-shark. He may be related to the blue shark-cats that can be caught while fishing, but he is unwilling to perform a DNA test to confirm this. When asked about this, he simply responded with \"No comment.\" During his free time, he loves surfing and catching the waves, using the custom-made surfboard he commissioned from a local surfboard shop near the pier. \n\nHe is from the surrounding area, having come to Poliboro to pursue his hobby in surfing. He wanted to be a 'professional surfer', flunking out of high school to try and accomplish this. However, he quickly realized that it isn't a viable career whatsoever. As a backup plan, he got a job at one of the shops near the pier. While here, he met his friends, Koriette and Pettal. When Koi was starting to prepare the plans for the wedding, she asked upon Shork to help her out. He gladly accepted this offer and helped her secretly set up the wedding to surprise Pettal. All went smoothly, apart from Pettal nearly having a heart attack from the surprise.",
+    "tooltip": "He is currently in a relationship with Oto Tilack, having made a custom surfboard for him as a gift.",
+    "alt_text": "Gray cat with a very light gray chest and face, with blue stripe fur markings. He is wearing black colored shorts"
+  },
+
+  "FISHER": {
+    "name": "Fisher White",
+    "aliases": ["nonseasonal"],
+    "social_media": "fisher",
+    "artist": "shashlml",
+    "version": "V_1_8",
+    "emoji": "<:fisher:1492924707303849995>",
+    "height": 58,
+
+    "color": "f3f5ff",
+    "description": "Fisher is a cishet male (he/him) who is pretty much an expert on the fish that commonly appear near Poliboro Beach year round. This isn't surprising considering his background.\n\nAt a young age, he always had an interest in marine wildlife and moreso in particular, fishing and the act of casting your rod to catch something. A key player in the reason in him forming this interest in fishing was as a result of his father working as a commercial fisherman for a nearby city. Fisher would often try to tag along with his dad to observe him at work, often sneaking onto the boat without his father's knowledge, as he would often get denied if he were to ask for permission normally.\n\nAs he got older, he would take on fishing as a hobby alongside his studies into marine wildlife. He figured that he might as well try to learn about the fish he would catch up. Nowadays, he is usually seen near or on the pier, casting his rod to try and catch fish.",
+    "tooltip": "His dream goal is to become a fisherman just like his father, but as of now, no opportunity has come up.",
+    "alt_text": "White cat with light blue fur markings"
+  },
+
+  "FISH_DEALER": {
+    "name": "Suspicious Fish Dealer",
+    "aliases": ["fish dealer", "dealer"],
+    "email": "e7btwe0dkjd8@discard.me",
+    "artist": "blah.bleh",
+    "dead": null,
+    "version": "V_1_15",
+    "emoji": "<:fish_dealer:1492924705714344106>",
+
+    "color": "595E74",
+    "description": "The fish dealer is a mysterious individual, not much is actually known about them. Their last name is rumored to start with \"R\", with the alternate alias used for them being, \"Mr. R\". Other than that, they occasionally appear at the pier offering people mysterious offers. Should you choose to accept, they may choose to either give you something entirely free of charge, or steal something from you.\n\nDespite this being a common occurrence, nobody has been able to catch them in the act, as they simply disappear into the night like if nothing ever happened, furthering their mysterious self. Anyone who has tried to contest getting stolen from typically goes missing or is left hospitalized. If you are approached by the Dealer for an offer, even if it appears to be that you are alone with them, you are not. Keep in mind, the leader of the biggest organized crime ring in the city wouldn't work alone.",
+    "tooltip": "They are suspected to be the leader of an organized crime ring within the city, and may be connected to a robbery conducted on a truck transporting goods to Koi's shop, but it's unconfirmed.",
+    "alt_text": "Pale cat wearing a green checkered tie with a gray suit, dark blue colored pants, a black hat, and black shoes with white soles"
+  },
+
+  "HAZEL": {
+    "name": "Hazel Sylvansdóttir",
+    "aliases": ["fall"],
+    "season": "FALL",
+    "artist": ".kanakoketsukane",
+    "version": "V_1_16",
+    "emoji": "<:hazel:1492924709585817611>",
+    "height": 56,
+
+    "color": "ED6335",
+    "description": "Hazel Sylvansdóttir is an aroace nonbinary (they/them) cat who works as a teacher in the Poliboro Beach School District (PBSD) as a high school teacher in English, history and literature. They were born in the town of Hvaðnivik, across the eastern sea. Their fascination with teaching came from an early age, where their parents stressed the importance of helping others to be their best selves. However, when Hazel came out as nonbinary, their parents were not supportive of them, thinking their confession was some sort of joke. This blew up into them now being no-contact after Hazel moved out at a young age to pursue their passions.\n\nAs Hazel has worked as a teacher for almost 10 years in Poliboro, many people have had them as their teacher, and they currently teach Leo Kiran (9th grade) and Minty Flynn (12th grade). This has landed them a very positive relationship with many well-known residents of the city, as many have either studied under them or had kids that study under them. Hazel’s teaching style has also been commended several times, winning the Teacher of the Year award both in 2019, 2024 and 2025, and currently having a rating of 9.7/10 on teacherratings.com. This has often resulted in them being the spokesperson for the school at events.\n\nOutside of work, Hazel has a fascination with autumn, and frequently takes fishing trips during weekends and breaks, commonly inviting friends such as the Elogiaba family. Hazel has always thought fall was the most beautiful season, as nature sheds its color and winds down to hibernate during the winter. And while they are physically active, often going on jogs in the morning, they love many indoor activities, such as reading and writing, as well as listening to music on the vinyl player, which they have over the years amassed a large album collection for, one of their most prized possessions.",
+    "tooltip": "When life brings you rain, sit inside near the fire.",
+    "alt_text": "Dark tan cat wearing an orange sweater and brown pants"
+  },
+
+  "ZAHRIA_KAITAI": {
+    "name": "Zahria Kaitai",
+    "aliases": ["halloween"],
+    "season": "HALLOWEEN",
+    "artist": "blah.bleh",
+    "dead": null,
+    "version": "V_1_17",
+    "emoji": "<:zahria_kaitai:1492924748005642291>",
+    "height": 60,
+
+    "color": "8DE4C1",
+    "description": "Zahria is an undead nonbinary (it/its) chimera. It's a zombie that has come back to life. Legends say, it was buried with its former lover, whom was a cat who knew how to fish. This cat, known as Mr. Kaitai, knew knowledge about the halloween fish similar to the other fishers who specialize in their specific season.\n\nThis is the only lead as to why Zahria has extensive knowledge on halloween fish. This legend lines up with former medical records dated decades ago, where they state that it was buried alongside Mr. Kaitai. The overall explanation on the cause of death for Mr. Kaitai is an unresolved mystery, as it is one of the various unsolved crimes in the city. Despite that, it's suspected it was an intentional assassination. Zahria stabbed itself upon hearing the news out of desperation to join its lover.\n\nAs for why Mr. Kaitai didn't rise back out of the dead like it, nobody knows. No explanation is known. All we know is, Zahria has a purpose to be back like this.",
+    "tooltip": "Seeking vengeance for the murder of its lover...",
+    "alt_text": "Black colored chimera zombie with several limbs mismatching from one another, wearing a dark brown shirt and shorts"
+  },
+
+  "MINTY_FLYNN": {
+    "name": "Minty Flynn",
+    "artist": "tallcakes",
+    "season": "HALLOWEEN",
+    "version": "V_1_18",
+    "emoji": "<:minty_flynn:1492924733618917446>",
+    "height": 57,
+
+    "color": "545454",
+    "description": "Minty is a cis female (she/her) cat. She does not know much about any fish apart from the really common ones. She hasn't touched a rod in her life and isn't interested in trying to cast or catch a fish, it isn't something she is interested in. What she is interested in though, is what people end up catching after a day of work. She currently works at the Poliboro Public Library as an assistant, helping organize the shelves and what not.\n\nMinty loves halloween, and obsesses over it when it's that time of the year. She loves it since it brings out the whimsy and joy in everyone, as well as the dark and spooky part of some people.",
+    "tooltip": "Several people have reported her eyes changing color, as people report seeing yellow eyes instead of white.",
+    "alt_text": "Black cat with lighter highlights, wearing an orange pumpkin shirt and blue pants"
+  },
+
+  "SANTA_CLAWS": {
+    "name": "Santa Claws",
+    "aliases": ["winter2"],
+    "season": "WINTER",
+    "artist": "blah.bleh",
+    "version": "V_1_18",
+    "emoji": "<:santa_claws:1492924743924580434>",
+    "height": 53,
+
+    "color": "EC6C68",
+    "description": "Santa Claws is the jolliest of them all, giving presents to all the fishers and people alike. Of course, only if you're on their nice list. We don't know if they see you while you're sleeping.",
+    "tooltip": "What even are the name of the reindeer again?",
+    "alt_text": "White cat with deer like antlers, wearing a pale red sweater, hat, and pants"
+  },
+
+  "BRIDGET_SKY": {
+    "name": "Bridget Sky",
+    "aliases": ["decor"],
+    "artist": "tallcakes",
+    "version": "V_1_20",
+    "emoji": "<:bridget_sky:1492924702409232655>",
+    "height": 56,
+
+    "social_media": "bridgetsk_y",
+    "email": "sky.bridget@foogle.com",
+
+    "color": "493443",
+    "description": "Bridget Sky is a pansexual cis female (she/her) bunny who runs the local decoration shop. She is very energetic, enthusiastic, but also friendly. It shows when she works at her shop, as she can occasionally be seen drinking coffee with Half & Half in it. It's assumed that this is how she manages to stay very energetic, but there may be another explanation for it.\n\nBridget is always seen wearing various amounts of decorations on her, consisting of bracelets, jewelry, earrings, necklaces, etc. With a wide variety of things she wears, it's a no-brainer why she is the go-to for any sort of decoration and runs the decor shop.",
+    "alt_text": "Dark purple bunny with a neon pink shirt and neon blue pants, along with neon yellow stockings and wearing assorted bracelets and earrings",
+    "tooltip": "She is currently dating Glendale and has been for a while.",
+
+    "metadata": {
+      "shop": {
+        "title": "Decor Shop",
+        "color": "COOLDOWN_REMOVE",
+        "image_url": "https://cdn.discordapp.com/attachments/1260770479078117376/1444133155727474791/bridget.png",
+        "alt_image_url": "https://cdn.discordapp.com/attachments/1260770479078117376/1444439412929986580/bridgetFall.png",
+        "april_image_url": "https://cdn.discordapp.com/attachments/1209159681147412501/1484361658598952960/IMG_1875.png",
+        "lines": [
+          "-Ow..",
+          "-Don't mind me! I err- I had an accident.",
+          "Noo. We do NOT accept scary evil dollars.",
+          "Everyone's always telling me to get off the counter, and I'm just like, well it's MY shop, what are you gonna do about it??",
+          "♫Dansa med oss, klappa era händ-♪ OH! Hi there-, didn’t notice you came in!!",
+          "No, the decor is NOT free, you DO have to pay for it...",
+          "Accidentally spilled some glitter on the floor a MONTH ago, and I'm STILL finding some nearly every day.",
+          "Watch your step! There's a thumbtack on the floor somewhere..",
+          "I hope that scream wasn't you because of the thumbtack. Whoopsies!",
+          "Aha! I found you- Oh wait, wrong person!"
+        ]
+      }
+    }
+  },
+
+  "GLENDALE_ORTIZ": {
+    "name": "Glendale Ortiz",
+    "email": "ortiz-g@ptc.com",
+    "artist": "olliedid_that",
+    "version": "V_1_20",
+    "emoji": "<:glendale_ortiz:1492924708428185600>",
+    "height": 72,
+
+    "color": "493443",
+    "description": "Glendale Ortiz is a cis lesbian female (she/her) sheep who works for the Poliboro Taxi Company. She's 6 feet tall, which is very tall considering how tall the others are.\n\nDue to her occupation as a taxi driver, she knows the city roads like the back of her hand. She has a sense for which route may be the most efficient to take, and can take you anywhere in the city, yet you only ever request a taxi to the shops.\n\nSeveral past customers have mentioned that she provides very valuable life advice every once in a while, with some people reporting it even saved their life from the worst. Her taxi stands out from the rest as it boasts very comfortable seating and even a display to view movies on. For this reason, she has a 5-star rating.",
+    "tooltip": "She is currently dating Bridget and has been for a while.",
+    "alt_text": "Pale sheep with brown hair and green tinted glasses. She is wearing a pale shirt with PolyBot on it, green tinted pants, and pale sandals",
+
+    "metadata": {
+      "shop": {
+        "title": "Taxi Service",
+        "color": "REPORT_YELLOW",
+
+        "image_url": "https://cdn.discordapp.com/attachments/1260770479078117376/1363397071339651262/taxi.png",
+        "lines": [
+          "So, where you wanna go?",
+          "Where to?",
+          "Anywhere you want to go?",
+          "Anywhere in particular?",
+          "Don't ever buy no weed from a gas station.",
+          "If a mysterious tall person in a suit tells you to collect some pages in a forest, you probably should.",
+          "Don't ever think about robbing the shopkeepers. You'll regret it.",
+          "By the way, this is free, the city pays for it.",
+          "You don't work for the dealer, right?",
+          "Santa Claws approved service, at least I'm told.",
+          "The restaurant is within walking distance you know.",
+          "Watch out, someone left a thumb tack on the floor."
+        ]
+      }
+    }
+  },
+
+  "POLYBOT": {
+    "name": "PolyBot",
+    "email": "me@poly.bot",
+    "artist": "blah.bleh",
+    "emoji": "<:polybot:1492924740556554384>",
+    "height": 44,
+
+    "color": "white",
+    "description": "PolyBot is a semi-anthro cat who is the sibling of PolyDevBot.",
+    "alt_text": "White semi-anthro cat with brown markings wearing a blue spotted bowtie",
+
+    "metadata": {
+      "decor": {
+        "BOTTOM": "BOWTIE"
+      }
+    }
+  },
+
+  "POLYDEVBOT": {
+    "name": "PolyDevBot",
+    "email": "you@polydev.bot",
+    "artist": "blah.bleh",
+    "emoji": "<:polydevbot:1492924741840015561>",
+    "height": 45,
+
+    "color": "353535",
+    "description": "PolyDevBot is a semi-anthro cat who is the sibling of PolyBot.",
+    "alt_text": "White and black furred semi-anthro cat with gray markings and cyan eyes"
+  },
+
+  "KIT": {
+    "name": "Kit",
+    "email": "kit@poly.bot",
+    "artist": "blah.bleh",
+    "emoji": "<:kit:1492924712979009676>",
+    "height": 72,
+
+    "color": "EBE0DE",
+    "description": "Kit (kit7183) is a quiet, typically very reserved white, orange, and grey calico cat who lives a few blocks from Main Street in Poliboro Beach. His quietness and formal appearance frequently drive people away, though in reality, he is helpful and rather calm. However, he only shares information about himself extremely infrequently. \n\nPeople believe that he is in charge of the so-called \"dev team\", the members of which seem to be able to control the city by coding, drawing, or writing changes into existence. He is the only one who is able to influence things by coding, as evidenced by the one time he was directly witnessed altering some part of reality. Reportedly, he entered a cafe near the beach, ordered an unspecified drink, and, upon being visibly dissatisfied with it, sat down and coded. One witness fluent in the coding language he used claimed that the code he wrote changed the values of the drink’s taste profile. After he finished coding and left the cafe, several customers complained about the drink tasting different.",
+    "tooltip": "If you ask him to code somebody out of existence, he might just code you out of existence instead. Don't test your luck.",
+    "alt_text": "Calico cat with yellow eyes, wearing a brown coat with a darker blue under t-shirt, and navy blue pants",
+
+    "metadata": {
+      "decor": 778318296666996796,
+      "text_message": [
+        "she isn't a chilly chum fellas, do not believe her lies",
+        "ok"
+      ]
+    }
+  },
+
+  "OLLIE": {
+    "name": "Ollie",
+    "email": "ollierdollier@poly.bot",
+    "artist": "olliedid_that",
+    "emoji": "<:ollie:1492924737230340268>",
+    "height": 45,
+
+    "color": "white",
+    "description": "Ollie (olliedid_that, he/they) is a 3'9\", white, cat-like blob who can usually only be found somewhere in the sewers. He is part of the dev team and therefore can draw things into existence, though he does not appear to draw for this purpose, instead only drawing for fun. In rare cases where he is not alone in the sewers, he is sometimes seen having a relationship like that of a sibling rivalry with Melmed.\n\nAlthough the members of the dev team live in nice places across Poliboro, he is the only one to live in squalor. This appears to be intentional, as he ignores offers of better housing. His home, built by hand and based on mansions in affluent neighborhoods in Poliboro, consists of trash from nearby dumpsters and sewage waste. When night falls, he is occasionally seen rummaging through restaurant dumpsters in search of food, which he prepares on a soggy, torn, three-year-old paper plate. Due to his lifestyle, he lives in isolation, though he seems to enjoy it.",
+    "tooltip": "He found a $100 lego set and put it around his house to protect against criminals. It didn't work.",
+    "alt_text": "White blob cat with black sunglasses",
+
+    "metadata": {
+      "decor": {
+        "ENTIRE": "CLICKBAIT",
+        "TOP_RIGHT": {
+          "item": "POLYTEAM_DECOR",
+          "style": 4
+        },
+        "BOTTOM_RIGHT": {
+          "item": "STICKY_NOTE",
+          "style": 4
+        },
+        "BOTTOM_LEFT": "OLLIE_STICKY"
+      },
+      "text_message": [
+        "pop by the gas station and buy me a free bag of chips, cheddar flavor, and 27 ice lemon teas",
+        "need more legoes 4 the sewers, make it sharp. avoid #98138.",
+        "SOMEONE TOOK MY SAXOPHONE AND IM IN THE HOSPITAL NOW. THIS ASSHOLE"
+      ]
+    }
+  },
+
+  "MELMED": {
+    "name": "Melmed",
+    "email": "melmed1@poly.bot",
+    "artist": "olliedid_that",
+    "emoji": "<:melmed:1492924732520009868>",
+    "height": 43,
+
+    "color": "BF7A57",
+    "description": "melmed (melmed1, he/him) is a short orange kitten fused to two slices of bread like a sandwich. As the lead writer of the dev team, he can write things into existence, though he mostly only writes about fish. When he is not writing about fish, he is typically in a fight with Ollie, as the two share a type of sibling rivalry. The two are seldom seen together not actively engaged in an argument or fight.\n\nMelmed can most often be found hidden in piles of bread, especially in restaurants, as he finds housing by sneaking into places where he can easily steal food. Upon choosing to leave a particular kitchen, usually by being chased off by an angry cook, he strolls through the streets of Poliboro until he finds a new place to live. It can take several weeks before he is discovered, at which point the process repeats. On especially cold nights, he is sometimes spotted in heated food display cases.",
+    "tooltip": "self insert",
+    "alt_text": "Brown cat in between two loaves of bread",
+
+    "metadata": {
+      "decor": 1021868601961087036,
+      "text_message": [
+        "I jus jumped a band director, I got a brand new saxophone",
+        "The places you are looking in hold no information."
+      ]
+    }
+  },
+
+  "TALLY": {
+    "name": "Tally Wally Cakes",
+    "email": "tallcakes@poly.bot",
+    "artist": "tallcakes",
+    "emoji": "<:tally:1492924747049078874>",
+    "height": 63,
+
+    "color": "C0F0FB",
+    "upload_name": "image_1654.png",
+    "description": "Tally (tallcakes, she/her) is a blue shapeshifting alien in the form of an anthropomorphic cat. Despite her not remembering much about her life before she lived in Poliboro, it is by far the most thoroughly documented part of her life. A government whistleblower leaked several highly classified documents about her, revealing that her parents were captured from their home planet and taken to Earth to be studied. Tally was soon born on Earth and was used to see how her species grows up. Unhappy with how long she was taking to grow up, the lead scientist decided to have her genes altered to unlock her shapeshifting abilities prematurely. Before tests could be completed, Tally managed to escape, though her methods were never revealed.\n\nAs a result of the gene editing, Tally’s shapeshifting abilities did not develop to be like her parents. She can only switch between a round cat and the anthropomorphic cat, rarely switching from the latter. In addition, she can alter the world around her with her art, though this seems to be unrelated to her species or childhood.",
+    "tooltip": "\"I'm just a chilly chum, fellas.\" - Tally when asked to comment on herself.",
+    "alt_text": "Light aqua alien cat with big black eyes, wearing a light purple sweater and pink shorts",
+
+    "metadata": {
+      "decor": 667612312122818581,
+      "text_message": [
+        "when in doubt, remember that i’m a chilly chum, fellas.",
+        "hello this is hatsune miku aka miku hatsune im on my side account because i'm locked out of my main account...",
+        "i jus made sum BULLSHIIT! [Image]",
+        "i need more yuri and yaoi pleaseee"
+      ]
+    }
+  },
+
+  "HIUFISH": {
+    "disabled": true,
+    "name": "Shash",
+    "email": "shashlml@poly.bot",
+    "dead": null,
+
+    "color": "blue"
+  },
+
+  "BRENIZ_ELOGIABA": {
+    "name": "Breniz Arthur Elogiaba",
+    "email": "brenizelogiaba@pbo.com",
+    "artist": "blah.bleh",
+    "version": "V_1_21",
+    "emoji": "<:breniz_elogiaba:1492924701524361387>",
+    "height": 64,
+
+    "color": "758483",
+    "description": "Breniz Arthur Elogiaba is a 66-year-old cishet male (he/him) who owns the local Paw'n Shop. He suffers from extremely blurry vision and is thus considered blind. Despite his blindness, his experience out in the field allows him to identify a fish just by scent alone.\n\nBreniz is married to Emily Flake Rodcasta and is the father to a daughter and a son. He loves his family deeply and shows great pride in his grandson’s accomplishments. He attended Poliboro Community College back in the day when he was 21 years old and got a degree in Marine Biology. He was considered the best fisher in his class. Most people consider him to have peaked during college, but he values his family more than his college days.\n\nBreniz prefers to be referred to by his full name, as he considers it the \"proper way to call someone\", something he's maintained since back in his day. He bought and set up his own business and proudly displays the fish he had personally caught. He deeply wishes he could fish once more, but his blindness prevents that from happening, thus being a key reason he runs the shop.",
+    "tooltip": "Good luck trying to low-ball him. He will not have it, and he WILL know.",
+    "alt_text": "Brown bear with a pale pocketed t-shirt and turquoise undershirt, along with dim tan pants and yellow wet boots",
+
+    "metadata": {
+      "shop": {
+        "title": "Paw'n Shop",
+        "color": "484B4E",
+        "image_url": "https://cdn.discordapp.com/attachments/1284555437013864611/1413187045383471115/THE_a_FORTNITE_ITEMSHOP_20250816231144.png",
+        "lines": [
+          "You smell nicer than yesterday.",
+          "My grandson just caught a rare fish! Would you like to see? He is very proud.",
+          "This strange man approached me on my way home and told me to \"scram.\" I did not appreciate his tone."
+        ]
+      }
+    }
+  },
+
+  "MERCURY": {
+    "disabled": true,
+    "name": "Mercury",
+    "email": "mercury@poly.bot",
+    "dead": null,
+
+    "color": "green"
+  },
+
+  "BLAH_BLEH": {
+    "name": "Blah . Bleh",
+    "email": "blah+bleh@poly.bot",
+    "artist": "blah.bleh",
+    "emoji": "<:blah_bleh:1492924698881949897>",
+    "height": 66,
+
+    "color": "C3D9F9",
+    "description": "Blah . Bleh (blah.bleh, he/him) is a 5'7\" anthropomorphic border collie, created in a lab. Genetically engineered to be the fastest artist, he loves to draw. As a result of his speed and talent, he was invited to join the \"dev team\" alongside Kanako. Like the rest of the artists, he can draw anything into reality, though just because he can, doesn’t mean he always will. He loves being a creative, working hard to make sure things are clean and organized. He loves the rest of the team. However, his relationship is a bit distant, as he lives far off from most of the team and prefers to live with his creator, a raccoon.\n\nAlthough he’s usually shy and reserved, with his friends, he can be pretty loud, but he likes it that way. He values his creativity, kindness, and justice. He thinks with equal parts emotion and reason, but he’ll only ever admit to thinking with reason. He loves to lounge around, but when it’s time to work, he can work quickly, efficiently, and easily. Although he’s good at drawing, that’s not all he can do; he can also write a bit! That said, you’d have to wade through some spelling and grammar mistakes.",
+    "tooltip": "Supposedly, if you catch him saying \"I like men :3\" you too may become gay",
+    "alt_text": "Gray border collie with light blue splotches, wearing a blue scarf, white t-shirt, blue shorts, and white socks",
+
+    "metadata": {
+      "decor": 815734706422546443,
+      "text_message": [
+        "Sekai de ichiban ohimesama, Sou iu atsukai kokoro ete yo ne?",
+        "So I falter on the second thought, I keep on running like a chicken with its head cut off",
+        "AUGH HE HAS RFUCKING AIMBOT THAT IS A CONTROLELR PALYER"
+      ]
+    }
+  },
+
+  "KANAKO_KETSUKANE": {
+    "name": "Moonako",
+    "email": "kan-of-coke@poly.bot",
+    "artist": ".kanakoketsukane",
+    "emoji": "<:kanako_ketsukane:1492924712102269200>",
+    "height": 58,
+
+    "color": "BF7A57",
+    "description": "Moonako (.kanakoketsukane, they/them) is a fox originally from somewhere in space. Their exact origins are unknown, but they have revealed that they have lived on several other planets before. Given their ability to alter reality with art, they have also been revered as a god on said planets. They remain humble about this fact, opting to only discuss it when explicitly asked.\n\nAlthough amiable and easy to talk to, they are difficult to find, as they spend the day living alone in a cave near Poliboro Beach. During the nighttime, however, they can sometimes be found in the city or at a peaceful fishing spot. When asked, they revealed that this was because the other Polybot Team members with similar abilities live in the city, and Poliboro's lack of nightly light pollution makes it possible to stargaze on any given night. While happy to live here, they still feel connected to space and would much rather be able to observe its beauty in quiet peace.",
+    "tooltip": "cocaine",
+    "alt_text": "Tan colored fox with dark brown hair and blue eyes, wearing a blue sweater with white stars and gold stripes, brown pants, and dark brown shoes",
+
+    "metadata": {
+      "decor": 1002136968462880778,
+      "text_message": [
+        "moonakoooo with whom spaceroba took it too far",
+        "the mafia has just entered my brain, and now you have to pay!",
+        "The FitnessGram PACER Test is a multistage aerobic capacity test that progressively gets more..."
+      ]
+    }
+  },
+
+  "AMBER_LYNN": {
+    "name": "Amber Lynn",
+    "artist": ".kanakoketsukane",
+    "version": "V_1_21",
+    "emoji": "<:amber_lynn:1492924697820528680>",
+    "height": 63,
+
+    "color": "AF4D2F",
+    "description": "Amber Lynn is a cis aroace female (she/her) fox who lives in the nearby forest. She has lived there for several years now, reaching possibly a decade. Every now and then, she appears out of the forest to the nearby beach to try and buy or sell stuff she has obtained. Usually, these offers are selling excess fish she has caught, any knickknacks she made or found, or to buy fish from people when she can't catch much. She doesn't like to accept gifts, often turning down any gift she gets unless its fish she can eat.\n\nMany people over the years have been curious on her backstory on why she lives in the forest. An interview was done a couple years back by a journalist who recorded the interview.\n\n*\"At a young age, I always felt passionate about the wild. I felt like it had a calling to me. Something was in the forest, that was calling for my name. I always wanted to be out there, but I couldn't for a long time. Until one day, I could. I took the chance I had, packed my belongings and went on an adventure, never to return to that forsaken place I used to call home. That day changed my life, and ever since then, well.. I've never felt better.\" - Transcript from an archived interview with Amber, circa ~3 years ago.*",
+    "tooltip": "She claims that she lost her shoe in a freak accident. The same where she got the scars from as well.",
+    "alt_text": "Light maroon fox with brown markings and emerald eyes, wearing a torn and patched up gray shirt, torn blue pants, a black shoe, and bandages over the arm and foot",
+
+    "metadata": {
+      "wtrader_event": {
+        "no_sale_leave": [
+          "The Amber got away!",
+          "Nobody seemed to be interested in her offers."
+        ],
+        "sale_leave": [
+          "\"Well, I'm off to the river, I've heard there's good fishing over there.\"\n-# \\- Amber Lynn",
+          "After having made some sales, she decided to continue wandering.",
+          "Someone else called upon the forest, for she must now answer the call and leave."
+        ],
+        "transaction_defaults": [
+          "Don't lose it!",
+          "Enjoy!"
+        ]
+      }
+    }
+  },
+
+  "KORAL_TILACK": {
+    "name": "Koral Tilack",
+    "artist": "blah.bleh",
+    "version": "V_1_22",
+    "emoji": "<:koral_tilack:1492924717173313657>",
+    "height": 58,
+
+    "color": "D5BAA9",
+    "description": "Koral Tilack is a cis pan female (she/her) mermaid otter who lives in the ocean with her brother Oto Tilack. She has a friendly sibling rivalry with Oto, often competing with him over mundane things. Generally, Koral is the more intelligent of the two siblings, and she sometimes uses this to tease Oto. Nonetheless, both siblings are quick to rush to the other's defense when needed, as they have a strong bond.\n\nAlthough Koral is smart, she is not as good at social interactions. She finds legs to be awkward to use and greatly prefers the ease and elegance of swimming; therefore, she stays underwater and does not go on land like Oto. Her preference means she does not interact with people on the surface often and is consequently not as good at talking with people. Still, she enjoys teaching people about things she is interested in, such as the ocean, and is regularly praised as an exceptional tour guide, even receiving Hazel’s approval.\n\nWhile she does not travel above water, she has many souvenirs from the surface. Koral is always willing to accept gifts from people on tours and has a cherished collection of items people have given her. She has been a big fan of eurodance music ever since she overheard Bridget listening to it while Koral was starting a tour. Similarly, she found a discarded MLM manga and has since gathered a collection of MLM and WLW manga that she hides from Oto, as she knows he would tease her.",
+    "tooltip": "for the one person who asked, she hasn't interacted with quadratics since high school and doesn't remember the quadratic formula",
+    "alt_text": "Light brown otter with gray markings and yellow to light pink gradient hair, and a blue mermaid tail",
+    "metadata": {
+      "exch_event": {
+        "spawn": [
+          "Hey, before we start, check out my offers!",
+          "I've got some tools that might help you catch fish!"
+        ],
+        "leave": [
+          "\"Well, let's get on with the tour shall we!\"\n-# \\- Koral Tilack"
+        ],
+        "transaction_defaults": [
+          "Good luck!",
+          "Enjoy!"
+        ]
+      }
+    }
+  },
+
+  "OTO_TILACK": {
+    "name": "Oto Tilack",
+    "artist": "blah.bleh",
+    "version": "V_1_22",
+    "emoji": "<:oto_tilack:1492924738685636618>",
+    "height": 59,
+
+    "color": "895844",
+    "description": "Oto Tilack is a cis gay (he/him) merman otter who lives in the ocean with his sister Koral. He is very fond of his family and is quick to rush to their defense. Since he lives with his sister, he sometimes helps her on her deep-sea tours and fills in for her when she is unable or unwilling to take people down. His shark tooth necklace is a family heirloom passed down several generations from when one of his ancestors fought off a shark to defend the family.\n\nHe is currently dating Shork. They first met when Shork was surfing, and an inexperienced surfer collided with him, knocking him unconscious. Oto noticed and safely carried the incapacitated Shork back to land, administering CPR until Shork woke up. Soon after, they became good friends. Although people around them said they were perfect for each other, they did not enter a romantic relationship for a decent amount of time. Now, however, they are practically inseparable.\n\nAfter Shork and Oto met, Oto learned how to surf and now greatly enjoys it. He usually surfs alongside Shork, with a custom-made board similar to his boyfriend's. Unlike surfing, however, he does not understand the appeal of fishing and prefers to dive into the ocean for fish. He likes talking to people about the ocean, which is one of the reasons he helps Koral with deep-sea tours.",
+    "alt_text": "Light brown otter with light tan markings and slight yellow hair, with a tooth necklace, and a blue mermaid tail when underwater, otherwise blue shorts with a dark gray tank top",
+    "metadata": {
+      "exch_event": {
+        "spawn": [
+          "Yo! I got some tools here that might help yall out!",
+          "Hey, I've got better supplies over here!"
+        ],
+        "leave": [
+          "\"Kewl, let's get started.\"\n-# \\- Oto Tilack"
+        ],
+        "transaction_defaults": [
+          "Hope it's useful for ya.",
+          "Happy fishing to ya."
+        ]
+      }
+    }
+  },
+
+  "SALEM_MARLEY": {
+    "name": "Salem Marley",
+    "artist": "blah.bleh",
+    "version": "V_1_22",
+    "emoji": "<:salem_marley:1492924742859100240>",
+    "height": 64,
+
+    "color": "white",
+    "description": "Salem Marley is a cishet female (she/her) wolf known mainly for being Santa Claws' personal bodyguard. Her parents were hitmen believed to be working for the Dealer, and they, in turn, raised her to be the perfect silent killer. She was named after the Dealer's mother, and Sheila Marley.\n\nDuring the early years of her life, they were highly abusive and strict towards her. After several years of this, her parents took her to the Arctic wilderness, where they would act as police attempting to track her down. She instead decided to run, using the survival skills forcefully imparted on her to stay alive until she stumbled across Santa Claws' home. Santa Claws took her in and raised her as their own alongside Sophie Neela. This in turn lead to the sibling-like relationship present between the two and why Salem would ultimately become the bodyguard of Santa Claws.\n\nAs a result of her abusive parents, Salem is quiet around people. She does not frequently visit Poliboro Beach; when she does, she is almost always armed with a knife, service rifle, a pistol, and military gear to scare people off. However, she is still sweet and respectful if you approach her, though she likely will not want you to and may try to get out of the conversation as quickly as she can. On occasion, she can be seen talking with Koi or Pettal at Koi’s store, as she bonded with the couple over a mutual resentment for the Dealer. The only reason she has not yet brought justice, vigilante or official, to the Dealer is that his whereabouts are always untraceable.",
+    "tooltip": "child abuse",
+    "alt_text": "Light gray white arctic wolf with blue eyes, wearing a black and gray combat outfit consisting of a vest, sweater, pants, boots, and holding a blue knife. She has a service rifle holstered around her back and a pistol on her left leg"
+  },
+
+  "JAYDEN_KOFLAF": {
+    "name": "Jayden Koflaf",
+    "email": "koflafjayden@littlerockgnb.food",
+    "artist": "olliedid_that",
+    "version": "V_1_23",
+    "emoji": "<:jayden_koflaf:1492924710953156710>",
+    "height": 65,
+
+    "color": "FCAA28",
+    "description": "Jayden Koflaf is a cis aroace male yellow corgi dog (he/they) who works as the daytime chef at Little Rock Grill & Bar. Although he is more than skilled enough to work at any exclusive, highly prestigious restaurant he pleases, he prefers to work with his friends at their restaurant, as he does not like the posh and snobbish mentality that such locations have. In addition, he mainly cooks for fun, and not primarily for the money. At one point, though, the quality of his cooking made a food reviewer visiting Little Rock cry from its delicious flavor.\n\nDespite cooking for a living, Jayden graduated as a film major. While in college, he needed to scrape by with whatever food he had on hand, forcing him to improvise. As time went on, he gradually improved at making meals from anything, and eventually found cooking to be his passion, though he never found a need to attend culinary school. He still sometimes dabbles in filmmaking, and he usually handles all of Little Rock's publicity. In addition to cooking and filmmaking, Jayden also enjoys walking along Poliboro's beaches and spending time with Cago, as the two are best friends.",
+    "tooltip": "he is yellow because he fell into the deep fryer and got deep fryered cuz hes clumsy.",
+    "alt_text": "Golden yellow corgi dog wearing a white chef outfit that includes a chef hat, button up shirt, and pants. He is holding a plate in his hand.",
+
+    "metadata": {
+      "shop": {
+        "title": "Little Rock Grill & Bar",
+        "color": "960000",
+        "_image_url": "",
+        "subshops": {
+          "LITTLE_ROCK_GRILL": {
+            "title": "Little Rock Grill",
+            "color": "96ab00",
+            "image_url": "https://cdn.discordapp.com/attachments/1305634197829980272/1457488050526486629/IMG_3968.jpg"
+          },
+          "LITTLE_ROCK_BAR": {
+            "title": "Little Rock Bar",
+            "color": "9600ab",
+            "image_url": "https://cdn.discordapp.com/attachments/1305634197829980272/1457488050262376509/IMG_3969.jpg"
+          }
+        }
+      },
+      "cooking": {
+        "waiting_room": [
+          "You're not the recruiter for the expensive restaurant opening soon right? Because I told you, I dont want the job."
+        ],
+        "main_area": [
+          "Can you tell Lorelai I gave her the ten dollars three years ago and she forgot?",
+          "Yeah the deep frier incident? Nothing bad happened from it."
+        ]
+      }
+    }
+  },
+
+  "CAGO_SHEPHERD": {
+    "name": "Cago Shepherd",
+    "email": "cago@littlerockgnb.food",
+    "artist": "olliedid_that",
+    "version": "V_1_23",
+    "emoji": "<:cago_shepherd:1492924703340498984>",
+    "height": 48,
+
+    "color": "405386",
+    "description": "Cago Shepherd is a cis aroace male penguin (he/him) who works as the nighttime chef at Little Rock Grill & Bar. Prior to Little Rock's opening, he worked as a cook for Farmer's Fries, though he hated his time there. He eventually quit once he and the rest of Little Rock's employees were ready to open the restaurant, and he proudly set fire to his uniform after his last shift. On the restaurant's second day, though, a customer tripped over him while he was bringing food to a table, so he no longer acts as a waiter in addition to his cooking duties like the rest of the employees.\n\nHe was first introduced to the rest of his friends by Jayden, as the two were college roommates. Cago also learned to cook during this time, as he and Jayden always had friendly competitions with each other, and cooking quickly became a main competition between the two. Given his short stature, Cago sometimes struggles to reach parts of the kitchen, but Little Rock's kitchen is built to suit him. He does, however, have to take a taxi to work, and is subsequently good friends with Glendale. Sometimes during his shift he can be heard shouting, as he hates mistakes, including those made by others. He is, however, very kind and caring once you get to know him.",
+    "tooltip": "once he enters his flowstate you can't stop him",
+    "alt_text": "Blue penguin with a white belly",
+
+    "metadata": {
+      "cooking": {
+        "waiting_room": [
+          "yo yo what's good?"
+        ],
+        "main_area": [
+          "Jayden recommends eating with your feet, because it's the meta. He does it all the time too.",
+          "Hey! I can take your order- hey- down here!-..",
+          "I BURNT THE FUCKING- oh hi how can i help you"
+        ]
+      }
+    }
+  },
+
+  "LORELAI_CAIMU": {
+    "name": "Lorelai Caimu",
+    "email": "lcaimu@littlerockgnb.food",
+    "artist": "blah.bleh",
+    "version": "V_1_23",
+    "emoji": "<:lorelai_caimu:1492924721325539518>",
+    "height": 62,
+
+    "color": "1B4FAA",
+    "description": "Lorelai Caimu is a cishet female blue jay (she/her) who works at Little Rock Grill & Bar as the daytime bartender. In addition to bartending, she is a highly talented artist, and originally wanted to be a tattoo artist for a living. After attempts at opening a tattoo parlor fell through, however, she met Cago and Jayden and began making drinks, and was later joined by Nora. While the group was coming up with the idea for Little Rock, Lorelai was the one to propose the name, based on an inside joke poking fun at Jayden for when he once said, \"To make a good meal, you gotta add a little rock and a little roll,\" while seasoning food. Lorelai especially enjoys teasing him for it, though he doesn't mind.\n\nShe generally spends most of her shift chatting with customers, and she is always very friendly and welcoming. However, she tends to avoid giving life advice, as she feels she is not qualified to do so. On one occasion, she splashed a person robbing the restaurant with a drink, providing enough of a distraction for them to be subdued. At home, she usually spends time drawing or tending to a small garden outside her apartment. She initially got into gardening after overhearing Pettal infodumping to Koi while they were on a date.",
+    "tooltip": "birb",
+    "alt_text": "Blue jay with dark blue and white markings, wearing a black shirt and dark gray overalls",
+
+    "metadata": {
+      "cooking": {
+        "waiting_room": [
+          "Hey.",
+          "Hey there."
+        ],
+        "main_area": [
+          "Can you tell Jayden he owes me ten bucks still?",
+          "Hey, do you know where I can talk to that gardener guy? I need his advice."
+        ]
+      }
+    }
+  },
+
+  "NORA_JULES_MAE": {
+    "name": "Nora Jules Mae",
+    "email": "norajm@littlerockgnb.food",
+    "social_media": "that_mjn",
+    "artist": "tallcakes",
+    "version": "V_1_23",
+    "emoji": "<:nora_jules_mae:1492924735443566614>",
+    "height": 64,
+
+    "color": "AA2037",
+    "description": "Nora Jules Mae is a bisexual demigirl (she/they/it) who is the night shift bartender at Little Rock Grill & Bar. She originally got into bartending from Lorelai, as the two were good friends growing up and regularly shared interests. The two are still best friends and will often stay past their shifts to hang out with each other. On one of the days when Nora stayed behind to chat with Lorelai, a robber entered the restaurant, and Nora knocked them out with a chair after Lorelai distracted them.\n\nOutside of Little Rock, she often spends her time listening to nightcore music. She also frequents Bridget's store and is well acquainted with Bridget. At times, the two can be seen fighting over aesthetics and music. In addition, she is proficient in hosting and planning, and holds all of the birthday parties among friends. This also leads to her leading all of the events at Little Rock, and her favorite is trivia.",
+    "tooltip": "hoot",
+    "alt_text": "Light tan owl with white markings, wearing a slate gray beanie cap, semi torn red shirt, striped t-shirt, and slate gray pants with various nick-nacks on it. She has red eyes and wears fingerless dark red gloves",
+
+    "metadata": {
+      "cooking": {
+        "waiting_room": [
+          "Hi. Hi. Hi. Don't rob us or I'll hit you with a chair.",
+          "Hoot."
+        ],
+        "main_area": [
+          "Buy my sinister brew.",
+          "Creatures lie here, looking through the win- Hey, didn't see you there."
+        ]
+      }
+    }
+  },
+  "BOXER": {
+    "name": "Boxer",
+    "email": "the+karateteacher@pbo.com",
+    "social_media": "the_karate_teach",
+    "artist": "blah.bleh",
+    "version": "V_1_23",
+    "emoji": "<:boxer:1492924700152697002>",
+    "height": 56,
+
+    "color": "F2A55D",
+    "description": "Boxer is a bisexual cis male (he/him) who claims to work as a karate teacher in Poliboro Beach. He says he learned to fight because he grew up in a dangerous area; however, he grew up in the suburbs and does not actually know karate. Most of his time \"teaching\" is spent reciting motivational quotes he found online, and he avoids actually fighting since he is very easy to defeat. In addition, he stole his signature black belt and uniform on \"permanent loan\" from a former friend.\n\nDespite being an obvious failure, he continues to have a big ego and is a major narcissist. He did not graduate from high school, as he felt he was \"too smart to need it.\" Instead, he tried working for the Dealer to seem cool and tough, but was never hired because he was too incompetent. He also has a massive crush on Salem, which she reciprocates by ignoring him and telling him to leave her alone.",
+    "tooltip": "he thinks hes the shit but he aint even the fart",
+    "alt_text": "Orange cat with white fur markings, wearing a typical white karate outfit with a black belt. He has black eyes and paws.",
+
+    "metadata": {
+      "cooking": {
+        "waiting_room": [
+          "Hi. Hi. Hi. Don't rob us or I'll hit you with a chair.",
+          "Hoot."
+        ],
+        "main_area": [
+          "Buy my sinister brew.",
+          "Creatures lie here, looking through the win- Hey, didn't see you there."
+        ]
+      }
+    }
+  },
+  "LEO_KIRAN": {
+    "name": "Leo Kiran",
+    "artist": "tallcakes",
+    "version": "V_1_23",
+    "emoji": "<:leo_kiran:1492924720377757929>",
+    "height": 55,
+
+    "color": "D6DEE1",
+    "description": "Leo Kiran is a cis aroace male (he/him) hybrid of a cat and dog. He is mostly known for being a conspiracy theorist who believes that all of Poliboro Beach is part of a \"bot\" controlled by the \"Polybot Team.\" These beliefs stem from a vivid dream he had, in which he watched Kit coding his character into said bot. Since then, he has become paranoid that the PolyBot Team is planning on \"deleting\" him, and spends most of his time trying to find a way to \"escape\" the bot. Even before he developed these theories, though, he was always extremely timid and easily began crying. In school, he spent most of his time in the closet of the nurse's office crying for various minor reasons.\n\nLeo is seldom seen outside. Whenever he is outside, he is usually only there to record and keep tabs on the PolyBot Team. Once confronted, he gets scared and flees or cowers and apologizes profusely on the verge of tears. If somebody begins recording him, however, he becomes defensive and will attempt to grab the camera and delete the footage. Any time he sees the team members doing something \"off,\" he takes it as evidence that they created the world and are acting against him. As a result of his odd behavior and paranoid theories, he goes largely ignored and is dismissed as delusional.",
+    "tooltip": "The only two people who know how to calm him down are Hazel and his mother, and he relies on them greatly for comfort.",
+    "alt_text": "Frost white cat/dog like person with black fur markings and eyes, wearing a turquoise sweater with a fish design present on the front, a navy blue bag on his right side, and torn blue pants."
+  },
+  "SHEILA_MARLEY": {
+    "name": "Sheila Marley",
+    "artist": "blah.bleh",
+    "version": "V_1_24",
+    "emoji": "<:sheila_marley:1495964075979706388>",
+    "height": 63,
+
+    "color": "494C4D",
+    "description": "Sheila Marley is a cisgender aroace female (she/her) wolf who works as a hitman for the Dealer and acted as Salem Marley's maternal figure. As a child, she was described as withdrawn and quiet, though still a relatively normal child. However, the death of her mother from a drug overdose while she was a teenager rendered her cold and emotionally distant, which carried on into her adult life. Shortly after her mother's death, she met an army recruiter and joined the military.\n\nIn the army, Sheila was deployed early on and quickly climbed through the ranks to become a lieutenant. After several months of serving in the military, she led her platoon into an active minefield. As a result, around half of the 40 soldiers died, and the remainder were injured; Sheila was left partially blinded, missing part of her ear, and with a permanent limp and leg pain. While awaiting release from the hospital, she committed her first direct murder on one of the surviving members of her platoon, who threatened to divulge that she had ignored clear warnings of the minefield. This murder was not discovered, and she was honorably discharged shortly after.\n\nUpon leaving the military, she returned to her home city of Poliboro Beach and joined the Dealer's organization early on in its existence. She became an extremely willing hitwoman and quickly became highly dedicated to the Dealer's enterprise. After several years of working for the Dealer, she was chosen to raise Salem Marley alongside Lazar Cherkov, as she was the coldest and most skilled hitwoman in the entire organization. Her treatment of Salem was highly abusive, both physically and psychologically. She would usually justify her abuse by claiming it would make Salem more resilient, sharper, and a better killer.\n\nWhen Salem eventually ran away, Sheila dedicated herself to tracking Salem down and pressuring her to rejoin the Dealer's organization. Although Salem is younger and likely more lethal than Sheila, Sheila maintains a condescending tone and insists that Salem needs the Dealer to succeed. Sheila considers Salem to be her only failed mission, hence why she refuses to leave Salem alone.",
+    "alt_text": "Dark gray arctic wolf with dark blue eyes, wearing a white tank top, a gray sweater wrapped around her waist, and camo pants. Her right eye is faded and has a scar across it, with her missing a piece of her left ear and has a limp in her left foot"
+  },
+  "LAZAR_CHERKOV": {
+    "name": "Lazar Cherkov",
+    "artist": "blah.bleh",
+    "version": "V_1_24",
+    "emoji": "<:lazar_cherkov:1495964075224469545>",
+    "height": 67,
+
+    "color": "white",
+    "description": "Lazar Cherkov is a cishet male (he/him) wolf who lives in the polar region working as one of the Dealer's main hitmen, and is the biological father of Salem Marley. He grew up in a rich family with parents who wanted him to carry on the family business. Instead, he chose to enlist in the military in rebellion and was quickly deployed. During his time serving, the atrocities that he witnessed quickly desensitized him, which would eventually help him become a hitman. Upon leaving the military with a UOTHC discharge, his parents continued pressuring him to take up the family business, and he would frequently argue with them over his refusal to do so. After months of fighting, Lazar eventually snapped and shot both of his parents to death with his hunting rifle and fled to Poliboro Beach.\n\nUpon moving to Poliboro Beach, Lazar was scouted by Dealer and pressured to join his organization, with the promise that Dealer would help Lazar avoid prison for murdering his parents. He quickly became one of the Dealer's best hitmen and closest cronies, leading to him being sent to Mount Calik to expand the Dealer's control into the Arctic region. While there, he had an accidental child with an unknown woman. The Dealer heard of this and ordered her to be raised as the perfect assassin, naming her Salem Marley after their mother and Sheila Marley, as she would raise Salem as the mother figure, and Lazar declined to name Salem after him.\n\nAccording to Salem, Lazar was the less abusive parent and would occasionally show her genuine affection. Still, he did physically and psychologically abuse her. Unlike Sheila, Lazar quickly moved on after Salem ran away and continued on with his regular missions. However, she does regularly force him to join her in pressuring Salem to return to the Dealer’s organization, though they remain unsuccessful.",
+    "alt_text": "White arctic wolf wearing a green t-shirt and green camouflage pants and tan steel toe boots",
+    "tooltip": "His parents would've been proud of Salem for remaining strong and brave despite all the abuse. Maybe he is, too."
+  },
+  "SOPHIE_NEELA": {
+    "name": "Sophie Neela",
+    "artist": ".kanakoketsukane",
+    "version": "V_1_24",
+    "emoji": "<:sophie_neela:1495964076759580822>",
+    "height": 59,
+
+    "color": "D4FDFF",
+    "description": "Sophie Neela is a cisgender pansexual female (she/they) snow leopard. She grew up in Mount Calik as an only child in a well-off family. Both her parents were caring and loved her greatly, though she recalls her parents being highly secretive and dismissive toward her when they were working. One day, shortly after she started school, she returned home to find both her parents gone and the house a mess; police suspected burglars looking for something specific, as there was a broken window and holes in the drywall. Once he learned of this, Santa Claws offered to raise Sophie, as her parents never returned.\n\nA few years after Santa began raising Sophie, Salem joined the two. Sophie and Salem quickly became best friends and have remained such ever since. Nowadays, their bond is like that of siblings who are quick to rush to each other's side when needed, which is why Sophie chose Salem to protect her tours. \n\nSophie is highly extroverted and outdoorsy, hence why she decided to become Mount Calik’s tour guide. She grew up exploring the town and surrounding areas and, as a result, knows the area and its attractions well. Her lively personality also makes it easy for her to connect with people, and subsequently makes her highly regarded. When people threaten her or her group, however, she is known to become tough and stand her ground.",
+    "alt_text": "Black spotted gray white snow leopard with blue eyes wearing a blue dress"
+  },
+  "KAZ_MONTIQUE": {
+    "name": "Kaz Montique",
+    "artist": ".kanakoketsukane",
+    "version": "V_1_24",
+    "emoji": "<:kaz_montique:1507648904898936954>",
+    "height": 57,
+
+    "color": "2C2E44",
+    "description": "Kaz Montique is an aromantic bisexual enby (they/them) chicken who works as a commercial flight pilot for a travel agency in Poliboro. They started working as a pilot due to their uncertain living conditions as a child, where their parents were constantly moving between houses and cities frequently. Young Kaz did not mind this, and became acclimated to the change, starting to treat every move as an adventure, with new places to explore. In their adult life, this mentality remained which motivated them to seek out a career that would have every day be a new adventure. \n\nDue to financial troubles within the travel agency, Kaz has been forced to pilot smaller and older vessels, such as their propeller-driven plane seating only around 10 people. This is believed to be due to the agency's roster of pilots being considered quite lackluster, with Kaz as a notable exception, being the only pilot within the agency who makes the trip to and from the arctic on a regular basis. \n\nBecause of them being the only person to fly this route, Salem is a frequent flier of theirs, with her flying to and from the arctic to help her friends and Santa. Due to meeting so often, Kaz and Salem have formed a solid friendship with her seeing them as a reliable and trusted ally, while Kaz sympathizes with her hardships and how she continues to push through while still being honest to herself and others.",
+    "alt_text": "Dark gray chicken with gold eyes, wearing a dark navy pilot vest and cap, along with gray pants and brown tinted shoes",
+    "tooltip": "child enrichment",
+    "metadata": {
+      "exch_event": {
+        "spawn": [
+          "Attention Attention! We'll be landing soon, so if you need any last minute tools, now's the time!",
+          "Attention! Anyone need to do any last minute tool shopping?",
+          "Last call! Who needs to buy tools?"
+        ],
+        "leave": [
+          "\"Alright! The exchange is closed, seatbelts on now! We're about to land soon!\"\n-# \\- Kaz Montique"
+        ],
+        "transaction_defaults": [
+          "You successfully bought %s `%s`!"
+        ]
+      }
+    }
+  }
+}

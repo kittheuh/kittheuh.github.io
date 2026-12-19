@@ -1,0 +1,18 @@
+{
+  "name": "Kit (Sona)",
+  "af_link": "https://artfight.net/character/9566797",
+  "artist": "isolectric",
+  "profile": {
+    "label": "Cisgender Heterosexual Male, I think.",
+    "pronouns": "any/idrc",
+    "species": "Cat",
+    "height": 72,
+    "occupation": "none"
+  },
+  "general": {
+    "img": "icon_kit.png",
+    "img_alt": "Calico cat with yellow eyes, wearing a brown coat with a darker blue under t-shirt, and navy blue pants",
+    "bio": "Kit is a quiet, typically very reserved white, orange, and grey calico cat who lives a few blocks from Main Street in Poliboro Beach. His quietness and formal appearance frequently drive people away, though in reality, he is helpful and rather calm. However, he only shares information about himself extremely infrequently. <br><br>People believe that he is in charge of the so-called \"dev team\", the members of which seem to be able to control the city by coding, drawing, or writing changes into existence. He is the only one who is able to influence things by coding, as evidenced by the one time he was directly witnessed altering some part of reality. Reportedly, he entered a cafe near the beach, ordered an unspecified drink, and, upon being visibly dissatisfied with it, sat down and coded. One witness fluent in the coding language he used claimed that the code he wrote changed the values of the drink’s taste profile. After he finished coding and left the cafe, several customers complained about the drink tasting different.",
+    "bio_alt": "If you ask him to code somebody out of existence, he might just code you out of existence instead. Don't test your luck."
+  }
+}
