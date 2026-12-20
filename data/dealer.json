@@ -12,6 +12,7 @@
     "img": "dealer.png",
     "img_alt": "Pale cat wearing a green checkered tie with a gray suit, dark blue colored pants, a black hat, and black shoes with white soles",
     "bio": "The fish dealer is a mysterious individual, not much is actually known about them. Their last name is rumored to start with \"R\", with the alternate alias used for them being, \"Mr. R\". Other than that, they occasionally appear at the pier offering people mysterious offers. Should you choose to accept, they may choose to either give you something entirely free of charge, or steal something from you.<br><br>Despite this being a common occurrence, nobody has been able to catch them in the act, as they simply disappear into the night like if nothing ever happened, furthering their mysterious self. Anyone who has tried to contest getting stolen from typically goes missing or is left hospitalized. If you are approached by the Dealer for an offer, even if it appears to be that you are alone with them, you are not. Keep in mind, the leader of the biggest organized crime ring in the city wouldn't work alone.",
-    "bio_alt": "They are suspected to be the leader of an organized crime ring within the city, and may be connected to a robbery conducted on a truck transporting goods to Koi's shop, but it's unconfirmed."
+    "bio_alt": "They are suspected to be the leader of an organized crime ring within the city, and may be connected to a robbery conducted on a truck transporting goods to Koi's shop, but it's unconfirmed.",
+    "color": "595E74"
   }
 }
