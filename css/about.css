@@ -71,7 +71,7 @@ dialog {
 
         p {
             margin: 0.25em 0;
-            max-width: 50vw;
+            /*max-width: 50vw;*/
         }
 
         #ci-name a {
@@ -119,6 +119,38 @@ dialog:focus-visible {
 
     p {
         text-align: right;
+    }
+}
+
+@media (max-width: 500px) {
+    section {
+        grid-auto-flow: row !important;
+        grid-template-columns: repeat(3, 1fr) !important;
+    }
+
+    section.igg-prefer-centered {
+        flex-wrap: wrap;
+    }
+
+    dialog {
+        width: 90vw;
+        height: 90vh;
+
+        .character-info {
+            flex-direction: column;
+            max-width: none !important;
+            max-height: none !important;
+        }
+
+        #ci-images {
+            max-width: none !important;
+        }
+
+        button {
+            position: fixed;
+            bottom: 1.5em;
+            right: 0.5em;
+        }
     }
 }
 
