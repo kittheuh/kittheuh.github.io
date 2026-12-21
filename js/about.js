@@ -7,8 +7,9 @@
         ".kanakoketsukane": "https://artfight.net/~LightningTheWolf",
         "isolectric": "https://x.com/silverusessai",
         "oayx_": "https://oayx.carrd.co",
+        "neetmoth": "https://artfight.net/~neetmoth",
         "ExonAuto": "https://exonauto.me/",
-        "Rashh": "https://artfight.net/~Xx_noellecarbdoard",
+        "rashh": "https://artfight.net/~Xx_noellecarbdoard",
         "TheMultiX PGDM": "https://vgen.co/TheMultiX_PGDM",
         "NeoValente": "https://ko-fi.com/neovalente",
     };
@@ -40,6 +41,7 @@
         let i = document.createElement("img");
         i.addEventListener("click", () => openImageFullView(i));
         i.src = "img/ocs/" + (url.startsWith("icon_") ? "icons/" : "sprites/") + url;
+        i.loading = "lazy";
         i.alt = alt;
         i.title = alt;
 
@@ -73,6 +75,7 @@
     function displayCharacterEntry(dataSrc) {
         const dialog = document.querySelector("dialog");
         if (!dialog) return;
+        dialog.style.setProperty("--dialog-border-color", "var(--forecast-teritary)");
 
         let charStatus = dialog.querySelector(".character-status");
         let charInfo = dialog.querySelector(".character-info");
@@ -132,6 +135,7 @@
                 }
             }
             imgContainer.scrollTo({top: 0, behavior: "instant"});
+            if (data.general.color) dialog.style.setProperty("--dialog-border-color", `#${data.general.color}`);
 
             charStatus.style.display = "none";
             charInfo.style.display = null;

@@ -56,18 +56,24 @@ dialog::backdrop {
 }
 
 dialog {
-    border-color: var(--forecast-teritary);
+    --dialog-border-color: var(--forecast-teritary);
+
+    border-color: var(--dialog-border-color);
     background-color: var(--forecast-night);
-    scrollbar-color: var(--forecast-teritary) var(--forecast-night);
+    scrollbar-color: var(--dialog-border-color) var(--forecast-night);
     color: white;
     text-align: center;
+
+    .character-bio {
+        max-width: 70%;
+    }
 
     .character-info {
         text-align: left;
         display: flex;
         gap: 1em;
         max-width: 80vw;
-        max-height: 80vw;
+        max-height: 80vh;
 
         p {
             margin: 0.25em 0;
@@ -83,9 +89,9 @@ dialog {
         }
 
         #ci-images {
-            border: 1px solid var(--forecast-teritary);
+            border: 1px solid var(--dialog-border-color);
             gap: 0.25em;
-            max-width: 30vw;
+            width: 30%;
             max-height: 70vh;
             overflow: auto;
             display: flex;
@@ -136,6 +142,10 @@ dialog:focus-visible {
         width: 90vw;
         height: 90vh;
 
+        .character-bio {
+            max-width: none !important;
+        }
+
         .character-info {
             flex-direction: column;
             max-width: none !important;
@@ -144,6 +154,7 @@ dialog:focus-visible {
 
         #ci-images {
             max-width: none !important;
+            width: unset !important;
         }
 
         button {
